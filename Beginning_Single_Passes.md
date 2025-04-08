@@ -1,0 +1,26 @@
+**Single passes** are passes in which the club does a single turn until
+arriving at the partner. They are often just called **passes**.
+
+*Teaching* people passing clubs: For the pattern labeled as
+\"assymetric\", one of passer is supposed to be far more advanced than
+the other, who needs no previous experience.
+
+[thumb\|upright=0.5](image:throwing-a-pass.png "wikilink") It is not
+necessary to be able to juggle 3 clubs alone (for the \"beginner\" side
+of the patterns when assymetric)
+
+-   [Throwing the first normal
+    passes](Throwing_the_first_normal_passes "wikilink")
+
+```{=html}
+<!-- -->
+```
+-   [Assymetric n-count vs
+    1-count](Assymetric_n-count_vs_1-count "wikilink")
+-   [5-club 1-count](5-club_1-count "wikilink")
+-   [720 - zip-pass](720_-_zip-pass "wikilink")
+
+Next steps:
+
+-   [Selfless Passing](Selfless_Passing "wikilink") or
+-   [Selfs and Passes](Selfs_and_Passes "wikilink")
