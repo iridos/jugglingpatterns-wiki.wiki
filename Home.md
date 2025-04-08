@@ -2,9 +2,11 @@ This repo is a backup for https://www.jugglingpatterns.de/mediawiki/
 
 Main content can be found there. 
 
-The github wiki here is supposed to make the content more accessible than a database dump.
+The github wiki here is supposed to make the content more accessible/viewable when the main site is down than a database dump.
 
-Original starting page at [[Main\_Page]] 
+The original starting page at [[Main\_Page]] uses a lot of mediawiki galleries to use pictures to describe links.
+
+The following is a manually edited page (partially) adapted to markdown
 
 ----
 
@@ -45,7 +47,7 @@ than the patterns here. Also, the pattern sequences here will often feel
 complex if you only did a lot of n-count type patterns until you get
 used to them.
 
-[[Beginning_Zaps]]
+* [[Beginning_Zaps]]
 Beginning Zaps`</font>` image:one-pass-notext.svg
 \|link=Beginning Single Passes \|`<font size=+1>` Beginning
 Single Passes`</font>` image:selfs.svg \|link=Juggling 3 Objects
