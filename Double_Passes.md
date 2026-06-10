@@ -79,6 +79,35 @@ to include a \"self-zip\" on one side to accomodate the double.
 -   942 - glass elevator
 -   PZPZPZZ (doubles) - 9229922
 
+## Selfless Passing Patterns (5-9 clubs) {#selfless_passing_patterns_5_9_clubs}
+
+Similar to the selfless passing with single passes, one can create a
+series of patterns with double passes but without selfs. Because the
+higher difference between a zip and a double pass, we need period 7
+patterns to be able to trade a double pass with a zip:
+
+with 5 clubs all patterns have at least one zip-zip in the sequence:
+
+-   9992222 - 5 clubs (with two zip-zip)
+-   9929222 - 5 clubs (with zip-zip-zip)
+
+```{=html}
+<!-- -->
+```
+-   9929922 - 6 clubs
+-   9992922 - 6 clubs (with zip-zip)
+-   9999222 - 6 clubs (with zip-zip)
+-   9929292 - 6 clubs (with zip-zip-zip)
+-   9992992 - 7 clubs
+-   9999292 - 7 clubs (with zip-zip)
+-   9999922 - 7 clubs
+-   9999992 - 8 clubs
+-   9999999 - 9 clubs
+
+other \"selfless\" patterns:
+
+-   7 club one-count with doubles (siteswap 7)
+
 ## 7 club patterns {#club_patterns_1}
 
 ### The best-known \"classic\" patterns {#the_best_known_classic_patterns}
@@ -86,25 +115,37 @@ to include a \"self-zip\" on one side to accomodate the double.
 -   [7-club 2-count (doubles)](7-club_2-count_(doubles) "wikilink")
     \<4p,3\>\<3,4p\>
 -   [7-club 3-count 966](7-club_3-count_966 "wikilink")
+-   [7 club bookends](7_club_bookends "wikilink")
 
-### Patterns beyond 7-club 2-count (kind of) {#patterns_beyond_7_club_2_count_kind_of}
+(There is a 7-club 4 count, is is done with triple passes)
+
+-   [8-club 2-count (doubles)](8-club_2-count_(doubles) "wikilink")
+
+### Towards 7-club why-not {#towards_7_club_why_not}
+
+There is a nice progression of patterns towards 7-club why-not.
+
+First, we make sure we can also throw double passes from the left hand
+and also diagonal passes:
 
 -   [7-club 2-count diagonal double
     passes](7-club_2-count_diagonal_double_passes "wikilink")
+
+Then we can do the Jim\'s with the possibility to first skip the flip in
+the pattern, then add it
+
 -   [7-club Jim\'s 2-count
-    99649669](7-club_Jim's_2-count_99649669 "wikilink")
+    9669964](7-club_Jim's_2-count_9669964 "wikilink")
+
+And finally we arrive at the 7-club why-not
+
+-   [7-club why-not 9968926](7-club_why-not_9968926 "wikilink") (with
+    heffs)
+
+### Towards 8-club PPS {#towards_8_club_pps}
+
 -   [7-club 3-count 966](7-club_3-count_966 "wikilink")
--   [8-club 2-count (doubles)](8-club_2-count_(doubles) "wikilink")
-
-```{=html}
-<!-- -->
-```
--   [7-club why-not](7-club_why-not "wikilink") (with heffs)
 -   [7-club PPS](7-club_PPS "wikilink") \<4p,4p,3\>\<3,3p,4p\>
-
-### Ugh
-
-[Evil side of 7-club 2-count](Evil_side_of_7-club_2-count "wikilink")
 
 ## 8 club patterns {#club_patterns_2}
 

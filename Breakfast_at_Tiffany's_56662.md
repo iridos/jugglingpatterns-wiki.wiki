@@ -3,13 +3,27 @@
 [thumb\|upright=1\|\"As I recall, I think we both kinda liked it\"\
 And I said, \"Well, that\'s the one thing we\'ve
 got\"](File:Breakfast_at_tiffanis.svg "wikilink")
-[Siteswap](Siteswap "wikilink"): 56662
 
-[Animation and diagrams](https://passist.org/siteswap/56662?jugglers=2)
+*This pattern is called \"Breakfast a Tiffany\'s\", because it will make
+learning to combine selfs with passes a piece of cake!*
+
+This is a 5-club passing pattern with one dedicated zap club. There is a
+series of exercises that you can use to build up to the final pattern.
+Each of them is compatible with the final pattern. Your aim in this
+should be to find something for each passer that they find somewhat
+difficult, but simple enough that you can keep running the pattern for a
+longer time without dropping - because time you spend on picking up is
+not time spent practicing.
+
+Each of the jugglers can choose their role/exercise independently. They
+can even switch between doing hold-hold, self-zip, or even flip-flip for
+the intermittent throws.
 
 Color-coding: the zap is [magic](magic "wikilink"): use a club of
 different color for the zap and that club will only do zaps in this
-pattern.
+pattern. Because the zap never does selfs, you will not have any self
+throws to turn wrong-end zap clubs, but will have to correct on the zap
+itself.
 
 A begins and throws straight zaps, B throws diagonal zaps.
 
@@ -23,8 +37,8 @@ incoming zap.
 A throws the zap and B reacts with self,self,zap, returning the club to
 A.
 
-    A 1|0: zap, wait, wait 
-    B 1|1:    self,   self,    zap
+    A 1|0: zap, wait, wait, wait, wait
+    B 1|1:    self,   self,    zap, hold, hold. 
 
 Repeat for both jugglers (note that one juggler will need to throw
 crossing zaps, the other will need to throw straight zaps)

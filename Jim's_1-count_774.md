@@ -1,4 +1,4 @@
-This pattern is part of the Jim\'s series of patterns.
+This passing pattern is part of the Jim\'s series of juggling patterns.
 
 ## Patterns to do before this one {#patterns_to_do_before_this_one}
 

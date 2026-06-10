@@ -39,17 +39,25 @@ even the 4 club [inverted_parsnip](inverted_parsnip "wikilink") or
 
 ## Next Patterns To Try {#next_patterns_to_try}
 
-Hence there is no obvious \"next\" candidate, but everything depends on
-the amount of practice you had with other throws outside this series.
+This is the last pattern of the selfless passing series, hence there is
+no obvious \"next\" candidate, but everything depends on the amount of
+practice you had with other throws outside this series.
 
-Throw height of passes needed here should mean you can do a [7 club
-2-count](7_club_2-count "wikilink") in the n-count series of patterns.
+-   adding a [flip](flip "wikilink")
 
--   [Jim\'s 1-count 774](Jim's_1-count_774 "wikilink") with a
-    [hold](hold "wikilink") is probably a bit easier, with a
-    [flip](flip "wikilink") it is probably harder
+gives you [Jim\'s 1-count 774](Jim's_1-count_774 "wikilink")
 
-### Passes and Zaps {#passes_and_zaps}
+-   adding a self and a heff you get 7777786
 
--   [77475](77475 "wikilink") (6 clubs) - many passes and a hold/flip
-    followed by a zap
+```{=html}
+<!-- -->
+```
+-   adding a self and a doublepass, self: gives you a period 9 pattern
+    with a [magic](magic "wikilink") double pass: 777777966
+
+```{=html}
+<!-- -->
+```
+-   switching two passes (77) to a dragon (95) with passes before and
+    after lets you do [Holy Grail](Holy_Grail "wikilink") (5,9,7) as
+    trick inside the pattern.

@@ -1,4 +1,4 @@
-Back to overview [Beginning Zaps](Beginning_Zaps "wikilink").
+← Back to overview [Beginning Zaps](Beginning_Zaps "wikilink") ←
 
 **Zaps** are fast throws in which the club only does a half turn or
 flies flat. They are like a normal pass caught by someone standing in
@@ -27,7 +27,7 @@ thrown above shoulder height so partner can catch it
 image:one-zap2.png\| what a horizontal throw often turns into - still
 works good
 
-Look at the pictures - I would consider all of these ok. The last one
+Look at the pictures - I would consider all of these ok. The middle one
 lets B catch a horizontal club - this only works if the club goes above
 shoulder height of B.
 
@@ -49,10 +49,20 @@ club down and control spin in a way that feels similar to
 over time, this technique is a very good starting point that works
 nearly immediately for most people.
 
+In the later patterns, one juggler will throw straight zaps (right hand
+to left hand and left hand to right hand) while the other juggler throws
+diagonal zaps (right hand to right hand and left hand to left hand). You
+can already distribute these roles when throwing only one club as zap.
+This will also have the effect that you practice the same amount with
+both hands.
+
+The following 3D animation can be turned and tilted with your
+mouse/finger: `{{Template:AnimateSiteswap|50000}}`{=mediawiki}
+
 ## How not to Throw Zaps - Common Problems {#how_not_to_throw_zaps___common_problems}
 
-[thumb\|upright=1.3\|Guess if your passing partner likes this kind of
-zap or not...](File:How_not_to_throw_zaps.jpg "wikilink")
+[thumb\|left\|upright=0.9\|Guess if your passing partner likes this kind
+of zap or not...](File:How_not_to_throw_zaps.jpg "wikilink")
 
 [thumb\|upright=0.5\|club thrown
 downwards](image:one-zap-no1.png "wikilink")
@@ -78,34 +88,13 @@ much](image:one-zap-no2.png "wikilink")
     -   you accientially used knifes or chain saws for your practice
         session. This is not good practice. Stick to soft plastic clubs.
 
-## How Long to Practice {#how_long_to_practice}
+## Using Three Clubs (504) {#using_three_clubs_504}
 
-When I practice this with someone, it takes maybe about 5-15 minutes
-with corrections from me until we can move on. If this throw is new for
-both partners, it may be better to give it more time. Specially as both
-will probably not be able to correct mistakes to the same degree.
-Continue practicing as long as you still see a tendency for the club to
-turn too much - or while you see a tendency for it to turn at all - or
-move on quicker but do the patterns easier than zap zap zip to get some
-more practice.
+You can extend the exercise to three clubs without too much change.
+Throws always go to the empty hand.
 
-Note: The throws in this exercise need to be better than what will be
-needed in the first pattern, because your attention will be on learning
-the sequence of throws and you cannot give the throw itself your full
-attention anymore. You can move on quickly here if you think the throws
-are good enough - but do come back to this simple throwing exercise for
-a couple of minutes when you notice that your throws become much worse
-in the pattern.
+Now, when you feel that this works well, you can use the time in which
+you are just holding the club to do a [flip](flip "wikilink") with the
+club:
 
-## Next patterns to try {#next_patterns_to_try}
-
-I usually start directly with zap zap zip, but there are two easier
-patterns:
-
--   [Lame Duck](Lame_Duck "wikilink") \"zap zip zip\" - Here really
-    nothing much except the zap. You fill the wait time zipping the
-    remaining club back and forth
--   [Zap Zap Flip](Zap_Zap_Flip "wikilink") Here, both are throwing
-    diagonal zaps at the same time.
--   [Zap Zap Zip](Zap_Zap_Zip "wikilink") This is an asynchronous
-    pattern which takes some time to learn
+-   [Three Club Zaps - 504](Three_Club_Zaps_-_504 "wikilink")

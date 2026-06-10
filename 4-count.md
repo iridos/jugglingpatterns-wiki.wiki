@@ -31,7 +31,10 @@ S=[self](self "wikilink")
 ## Additional Things to Do {#additional_things_to_do}
 
 As this (and the other n-count patterns) has been a very common pattern
-for a long time, it has accumulated many tricks to do.
+for a long time, it has accumulated many tricks to do. There are all
+kinds of carries and trick throws. These are difficult to describe and
+probably each needs its own Page and a video demonstrating it, so for
+now only the siteswap-type tricks are described.
 
 ### Siteswap changes on your side {#siteswap_changes_on_your_side}
 

@@ -1,7 +1,7 @@
 [thumb\|upright=1\|More electricity for your parsnip and
 family](File:Zapnips.svg "wikilink")
 
-\"Zapnips\" are patterns based on the [Selfless
+\"Zapnips\" are juggling patterns based on the [Selfless
 Passing](Selfless_Passing "wikilink") series and specifically based on
 [Parsnip](Parsnip "wikilink"), but some of the passes are changed to a
 kind of \"early zap\".
@@ -48,14 +48,14 @@ Relatively easy patterns with Zaps:
 
 → Sub-page [Inverted Zapnips](Inverted_Zapnips "wikilink")
 
-## \"Inverted Zapnips\'s Sibling\" - Based on PPzzz (4 clubs) {#inverted_zapnipss_sibling___based_on_ppzzz_4_clubs}
-
-Still a TODO
+## \"Inverted Zapnips\'s Sibling\" - Based on PPzzz (72722) (4 clubs) {#inverted_zapnipss_sibling___based_on_ppzzz_72722_4_clubs}
 
 Patterns:
 
--   PFZzz
--   SZZzz
+-   PFZzz 72425
+    [animation](https://passist.org/siteswap/72425?jugglers=2)
+-   SZZzz 62525
+    [animation](https://passist.org/siteswap/52652?jugglers=2)
 -   theoretically 0ZZzH (H=heff, 0=empty hand), but that\'s horrible
 
 ## Zapnips: Patterns Based on Parsnip and its Sibling-Pattern (5 clubs) {#zapnips_patterns_based_on_parsnip_and_its_sibling_pattern_5_clubs}
@@ -74,12 +74,15 @@ With the patterns based on Parsnip (as far as included as of now):
 → Sub-page [Parsnip\'s Brother
 Zapnips](Parsnip's_Brother_Zapnips "wikilink")
 
-## Patterns Based on Martin\'s One-Count PPPPz (6 Clubs) (last one with a [heff](heff "wikilink")) {#patterns_based_on_martins_one_count_ppppz_6_clubs_last_one_with_a_heff}
+## Patterns Based on Martin\'s One-Count PPPPz (6 Clubs) (last one with a triple self) {#patterns_based_on_martins_one_count_ppppz_6_clubs_last_one_with_a_triple_self}
 
 -   \"technical\" difficulty: overall higher than with parsnip due to
     the extra club
     -   with heff: much more difficult, because of the combination of
         heff and zap
+    -   with triple self: even higher trow comobined with zaps, oattern
+        becomes basically a one count with zaps interrupted by a triple
+        self
 -   \"lyrics\" difficulty: easier than with the 5-club patterns as less
     different throws are mixed
 

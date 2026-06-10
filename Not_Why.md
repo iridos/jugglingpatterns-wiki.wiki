@@ -1,3 +1,5 @@
+← Back to [Why Not](Why_Not "wikilink") ←
+
 This pattern is very similar to why-not. And of the same general
 difficulty.
 
@@ -22,12 +24,12 @@ clubs in their right hand and has crossing passes.
 Both clubs of B are in the same hand, so that one hand is free for the
 zip.
 
-    A 2|2: P H P Z S 
-    B 0|2:  Z S P H P
+    A 2|2: P H P z S 
+    B 0|2:  z S P H P
 
 P=[pass](pass "wikilink")
 
-Z=[zip](zip "wikilink")
+z=[zip](zip "wikilink")
 
 H=[heff](heff "wikilink")
 
@@ -40,8 +42,8 @@ zip-self, you will probably do the zip-self automatically at that point.
 A can even switch into that Sequence on throw 2 of the start, B has to
 wait until they reach the \"P S P\" sequence:
 
-    A 2|2:  P H P S Z P H P S Z......
-    B 2|1:   H Z P H P S Z P H P .......
+    A 2|2:  P H P S z P H P S z......
+    B 2|1:   H z P H P S z P H P .......
              ^--- beginning H Z is why-not, then B switches to not why
 
 ## Other Things to Do {#other_things_to_do}

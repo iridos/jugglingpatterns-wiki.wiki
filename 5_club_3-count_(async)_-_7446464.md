@@ -2,7 +2,7 @@
 
 [ 3 club cascade](Beginning_Selfs_-_Juggling_3_Clubs "wikilink")
 
-## 5 club 4-count (async) {#club_4_count_async}
+## 5 club 3-count (async) {#club_3_count_async}
 
 A starts with 3 clubs and throws diagonal passes, B starts with 2 clubs
 and throws straight passes.

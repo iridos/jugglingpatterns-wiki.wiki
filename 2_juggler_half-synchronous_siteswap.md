@@ -1,6 +1,8 @@
 This is a form of [siteswap](siteswap "wikilink") for two jugglers and
-describes a lot of \"classical\" patterns. 4-count, 3-count,... but also
-7-club 2-count.
+describes a lot of \"classical\" patterns.
+[4-count](4-count "wikilink"),
+[3-count](3-count "wikilink"),[2-count](2-count "wikilink")... but also
+[7-club 2-count](7-club_2-count "wikilink").
 
 # Typical Throws (with Clubs) {#typical_throws_with_clubs}
 

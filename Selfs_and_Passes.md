@@ -3,7 +3,17 @@ combination with [zips](zip "wikilink")) and at the point where you can
 juggle three clubs alone **and** throw good passes, only then we start
 combining the throw types.
 
-## 4 Clubs
+In this overview page are the patterns like 4-count that are classically
+also the starting patterns for passing beginners. They also used to be
+the \"only\" patterns people know.
+
+## 3 Clubs
+
+-   [Mini Oscar 23622](Mini_Oscar_23622 "wikilink") very similar to
+    [Oscar 53642](Oscar_53642 "wikilink") with 4 clubs - a full pattern
+    missing the \"pass\" club there
+
+## 4 Clubs {#clubs_1}
 
 -   [Oscar 53642](Oscar_53642 "wikilink") (also see [Oscar-II
     53552](Oscar-II_53552 "wikilink"), but that\'s \"selfless\")
@@ -160,11 +170,11 @@ surprising selfs after the zip.
 ```
 -   [7777266777726666](7777266777726666 "wikilink")
 
-## 7 Clubs {#clubs_1}
+## 7 Clubs {#clubs_2}
 
 -   [7 club 2-count (singles)](7_club_2-count_(singles) "wikilink")
 -   [Techno](Techno "wikilink")
 
-## 8 Clubs {#clubs_2}
+## 8 Clubs {#clubs_3}
 
 -   [8 club 2-count sync](8_club_2-count_sync "wikilink")

@@ -56,8 +56,8 @@ because it is period 3 with three different throws. Funky bookends is
 also maybe harder, because it also mixes many different throws.
 
 -   Removing one \"86\", we
-    get:[786](https://passist.org/siteswap/786?jugglers=2) [French Three
-    Count 786](French_Three_Count_786 "wikilink")
+    get:[786](https://passist.org/siteswap/786?jugglers=2) [7-club
+    French 3-count 786](7-club_French_3-count_786 "wikilink")
     -   Adding \"77\" to the French Three Count, we get [Funky Bookends
         77786](Funky_Bookends_77786 "wikilink")
 
@@ -82,3 +82,53 @@ also maybe harder, because it also mixes many different throws.
 All async patterns with single passes (like these here) can be shifted
 by half a beat to get a half-sync pattern with one side throwing single
 passes (3p) and one side throwing double passes (4p).
+
+## Related Patterns {#related_patterns}
+
+### Symmetric Hands {#symmetric_hands}
+
+One can \"fix\" the half-symmetric 6-count popcorn to two 5-count or
+7-count patterns in which both hands of each juggler do the same thing,
+but the two jugglers have different patterns. Because there are always
+as many double-throws as single-throws in the pattern, that means one
+juggler will have a heff less/more in the pattern and the other juggler
+will have a self less/more compared to 6-count.
+
+5-count:
+
+    A 2|2  4p   3   3    3    4
+    B 2|1  3    4   4   4p    3
+
+7-count
+
+    A 2|2  4p   3   3   3    4   4    4
+    B 2|1  3    4   4   4p   3   3    3
+
+### More/Different Passes {#moredifferent_passes}
+
+One can also adjust the 6-count to have more passes - mostly this gives
+a mix of double and single passes.
+
+These patterns can be thrown with straight double passes and crossing
+single passes or with straight single passes and crossing double passes.
+
+2nd 4 to 4p (on A - B adjusted accordingly): B starts with 4 clubs.
+
+      R|L   R    L   R   L    R   L  <--(valid for straight single passes)
+    A 2|1  4p    3   3   3    4   4p   
+    B 2|2  3p    4   4   4p   3   3   
+
+If both start with the right hand, single passes are thrown straight and
+double passes crossing. If double passes are supposed to be straight,
+one of the jugglers has to start with their left hand. This is true for
+all of these patterns.
+
+1st 4 to 4p (on A - B adjusted accordingly):
+
+    A 2|2  4p   3   3   3    4p    4  
+    B 2|1  3    4   4   4p    3   3p  
+
+All double to passes (on A - B adjusted accordingly):
+
+    A 2|1  4p   3   3   3    4p   4p  
+    B 2|2  3p   4   4   4p    3   3p  

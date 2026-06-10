@@ -1,3 +1,4 @@
+← Back to [Selfless Passing](Selfless_Passing "wikilink") ←
 [thumb\|upright=1\|Pass Pass Zip Pass Zip:
 Parsnip!](File:Parsnip.svg "wikilink") This pattern is part of the
 [Selfless Passing](Selfless_Passing "wikilink") series of patterns. The
@@ -18,12 +19,6 @@ compared to easier patterns, go back to:
         but with one club less has more room for bad passes. It also has
         the problem/advantage that you can stop when every hand has one
         club, which can destroy the rhythm.
-
-## Companion Pattern {#companion_pattern}
-
-[6-club 1-count - 3p](6-club_1-count_-_3p "wikilink") - this is of
-similar difficulty. It\'s good to practice both patterns, as both tend
-to make you pick up different bad habits.
 
 ## Parsnip
 
@@ -55,11 +50,22 @@ pattern.
 -   you can continue to add one pass more (PPZPZPP for A) or try to run
     the whole pattern next.
 
+## Companion Patterns {#companion_patterns}
+
+-   [6-club 1-count - 3p](6-club_1-count_-_3p "wikilink") - this is of
+    similar difficulty. It\'s good to practice both patterns, as both
+    tend to make you pick up different bad habits.
+-   [The brother of parsnip -
+    77272](The_brother_of_parsnip_-_77272 "wikilink") This has the same
+    throws ordered differently
+
 ## Next Patterns {#next_patterns}
 
-[The ugly brother of parsnip -
-77272](The_ugly_brother_of_parsnip_-_77272 "wikilink")
+-   [PPPPz - 77772](PPPPz_-_77772 "wikilink") - 6 clubs, feels already
+    pretty close to 7 club one-count. This should be very doable if your
+    parsnip and its compagnion patterns are all stable and feel easy.
 
 ## Compatible Patterns {#compatible_patterns}
 
-7 club pattern: [Funky Bookends](Funky_Bookends "wikilink") (PHPPS)
+7 club pattern: [Funky Bookends 77786](Funky_Bookends_77786 "wikilink")
+(PHPPS)

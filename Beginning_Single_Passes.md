@@ -1,3 +1,11 @@
+Other languages:
+[Deutsch](Beginning_Single_Passes/DE_Erste_Singlepässe_werfen "wikilink")
+![](German_flag.svg "German_flag.svg"){width="30"}
+
+This is page is supposed to help you learning passing with with regular
+single passes - ideally with the help of someone more experienced to
+help you along.
+
 **Single passes** are passes in which the club does a single turn until
 arriving at the partner. They are often just called **passes**.
 
@@ -5,7 +13,7 @@ arriving at the partner. They are often just called **passes**.
 \"assymetric\", one of passer is supposed to be far more advanced than
 the other, who needs no previous experience.
 
-[thumb\|upright=0.5](image:throwing-a-pass.png "wikilink") It is not
+[thumb\|upright=0.5](image:throwing-a-pass.svg "wikilink") It is not
 necessary to be able to juggle 3 clubs alone (for the \"beginner\" side
 of the patterns when assymetric)
 

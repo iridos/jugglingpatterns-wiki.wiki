@@ -55,10 +55,15 @@ your other hand and then your face.
 The two green circles are the two places you walk to on the other side
 holding two clubs after having thrown your pass.
 
-Here, M has already walked to the other side (grey dotted arrow line)
-and is ready to take the place of B (black arrow). B will become M at
-this point and walk to the green circle on the other side (long black
-arrow).
+On the top green line, the one 3-count pass is flying back and forth. ①
+Juggler B throws a pass and then ② becomes the new M, leaving their the
+spot on the top-right and walks towards the left-bottom circle. ③ M
+walks into the place where B was, becoming the new B, ready to catch the
+returning pass from A. ④ A does \"self, self\" and then turns into B to
+return the pass. ⑤ As already described above, A turns into B, B turns
+into M and M turns into B. Note that in the next step after the
+role-change B and M are on the left side while A is on the right side of
+the picture.
 
 The green rectangle is the area on which all your walking points are...
 if available, it is good to have such a rectangle on the floor - or at

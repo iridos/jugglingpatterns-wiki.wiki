@@ -22,9 +22,17 @@ As text:
     A2|2 DPass Self
     B1|2 Self  DPass
 
+Assymetric with one juggler who can at least juggle 6 count popcorn:
+
+    A2|2 4p 3  3   3   4p
+    B2|1 3  4  4   4p  3
+
 ## Next Patterns to Try {#next_patterns_to_try}
 
 -   same pattern, but both throw passes from the left hand
 
-[7-club 2-count diagonal
-(doubles)](7-club_2-count_diagonal_(doubles) "wikilink")
+```{=html}
+<!-- -->
+```
+-   [7-club 2-count diagonal
+    (doubles)](7-club_2-count_diagonal_(doubles) "wikilink")

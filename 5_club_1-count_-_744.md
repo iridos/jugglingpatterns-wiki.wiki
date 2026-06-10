@@ -1,4 +1,5 @@
-**5-club [1-count](1-count "wikilink")**
+← Back to [Selfless Passing](Selfless_Passing "wikilink") ← **5-club
+[1-count](1-count "wikilink")**
 
 ```{=mediawiki}
 {{Template:AnimateSiteswap|744}}
@@ -9,7 +10,7 @@
 Juggler Objects (L\|R): Throw Sequence
 
     A 1|2: pass, wait, wait
-    B 1|1:    pass, wait, wait
+    B 1|1:   wait, pass, wait
 
 This is the equivalent of juggling 3 clubs with 2 hands.
 
@@ -67,9 +68,9 @@ straight passes.
     into the long holding times
 -   744 with \"active 4\": fill in \"flip, flip\" into the long holding
     times
--   [645](645 "wikilink") \"late zap\" - react to the incoming pass with
-    \"self,zap\" instead of a pass. The zap has a different direction
-    (diagonal/straight) than your passes had.
+-   [Killer Bunny](Killer_Bunny "wikilink") 645 \"late zap\" - react to
+    the incoming pass with \"self,zap\" instead of a pass. The zap has a
+    different direction (diagonal/straight) than your passes had.
 
 \- 7 club patterns (mixed form has 6 clubs)
 

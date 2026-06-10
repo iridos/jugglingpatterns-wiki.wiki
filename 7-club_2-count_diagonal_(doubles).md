@@ -1,5 +1,4 @@
-Back to overview page: [Double
-Passes](Double_Passes#7_club_patterns "wikilink")
+← Back to [Double Passes](Double_Passes#7_club_patterns "wikilink") ←
 
 ## Pattern Description {#pattern_description}
 
@@ -32,7 +31,5 @@ pattern to practice getting better timing on your throws.
 
 ## Next Patterns to Try {#next_patterns_to_try}
 
--   same pattern, but both throw passes from the left hand
-
-[7-club 2-count diagonal
-(doubles)](7-club_2-count_diagonal_(doubles) "wikilink")
+-   [7-club Jim\'s 2-count
+    9669964](7-club_Jim's_2-count_9669964 "wikilink")

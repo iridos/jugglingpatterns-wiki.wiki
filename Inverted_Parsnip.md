@@ -1,3 +1,4 @@
+← Back to [Selfless Passing](Selfless_Passing "wikilink") ←
 [thumb\|upright=1\|Pass Zip Zip Pass Zip: Inverted
 Parsnip!](File:Inverted_parsnip.svg "wikilink") This pattern is part of
 the [Selfless Passing](Selfless_Passing "wikilink") series of patterns.
@@ -6,8 +7,8 @@ one club more and one zip less.
 
 ## Patterns to do before this one {#patterns_to_do_before_this_one}
 
--   [5-club 1-count](5-club_1-count "wikilink") - should be about
-    similar difficulty as this
+-   [5 club 1-count - 744](5_club_1-count_-_744 "wikilink") - should be
+    about similar difficulty as this pattern, but has a simpler sequence
 
 ## Inverted Parsnip {#inverted_parsnip}
 
@@ -60,6 +61,11 @@ steady rhythm in the pattern is important for success.
 If this becomes easy, you can try doing the single zip behind your back
 and also do the first zip in zip-zip behind your back and the second one
 in front so that the club circles around your body.
+
+## Sibling Patterns {#sibling_patterns}
+
+-   [Brother of inverted
+    parsnip](Brother_of_inverted_parsnip "wikilink")
 
 ## Next Patterns {#next_patterns}
 

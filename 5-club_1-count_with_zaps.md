@@ -28,7 +28,7 @@ apart now to avoid collisions.
     -   Straight zaps should be far enough outside
 -   \"it\'s too fast\"
     -   if you got zap-zap-zip to become slow and relaxed, it will be
-        faster
+        slower too
     -   don\'t do throws earlier than you need, that speeds up the
         pattern
     -   keep doing throws from low down a bit upwards.
@@ -45,7 +45,12 @@ just stop and hold the club.
 
 This pattern concludes the \"selfless passing with zaps\" minseries.
 
-Next possible patterns will all mix zaps with other throws.
+Next possible patterns will all mix zaps with other throws - but you can
+do that selectively on one juggler with the
+
+-   [Passes versus Zaps One Count -
+    57](Passes_versus_Zaps_One_Count_-_57 "wikilink") - if you have
+    someone who can do the one-count with passes part
 
 The nicest of those is - and the asynchronous version is a named pattern
 called \"killer bunny\"

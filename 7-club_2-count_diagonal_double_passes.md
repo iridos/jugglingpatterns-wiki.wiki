@@ -34,5 +34,9 @@ As text:
 
 ## Next Patterns to Try {#next_patterns_to_try}
 
+If this pattern works even somewhat well, you can try the Jim\'s 2-count
+in which both jugglers keep switching between having double passes from
+their right and from their left hand in a 2-count like fashion:
+
 -   [7-club Jim\'s 2-count
-    9964966](7-club_Jim's_2-count_9964966 "wikilink")
+    9669964](7-club_Jim's_2-count_9669964 "wikilink")

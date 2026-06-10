@@ -1,55 +1,20 @@
-## Heffs in Solo Patterns - 4 club exercises {#heffs_in_solo_patterns___4_club_exercises}
-
-Recommended solo-patterns before you start:
-
--   [solo 423](solo_423 "wikilink")
--   [solo 40](solo_40 "wikilink") - two clubs in one hand with doubles
--   [solo 441](solo_441 "wikilink")
--   [solo 4 clubs with doubles](solo_4_clubs_with_doubles "wikilink")
-
-## Single-Passes and [Heffs](Heff "wikilink") {#single_passes_and_heffs}
-
-Tricks, typically done in 4-count, 3-count, etc.
-
--   [441 heff,heff,zip in
-    4-count](441_heff,heff,zip_in_4-count "wikilink")
--   [heff,hold in 3-count](heff,hold_in_3-count "wikilink")
--   [heff,hold in 4-count](heff,hold_in_4-count "wikilink")
--   [heff,zap in 4-count](heff,zap_in_4-count "wikilink")
--   [pass,self,self,heff,flip](pass,self,self,heff,flip "wikilink")
-
-First patterns with a heff - 5 club why nots
-
--   [5c why-not](5c_why-not "wikilink")
--   [5c not-why](5c_not-why "wikilink")
-
-### The Why not Family - 6-7 clubs {#the_why_not_family___6_7_clubs}
-
--   [Why not](Why_not "wikilink")
--   [Not why](Not_why "wikilink")
--   [Maybe](Maybe "wikilink")
--   [Not likely](Not_likely "wikilink")
--   [Only on Sunday with good
-    weather](Only_on_Sunday_with_good_weather "wikilink")
-
-7 club why nots:
-
--   [7 club why-not 9968926](7_club_why-not_9968926 "wikilink")
--   [7 club not-why 9689962](7_club_not-why_9689962 "wikilink")
-
 ## Double Selfs in Solo Patterns // Learning the 5 Ball or Club Cascade {#double_selfs_in_solo_patterns_learning_the_5_ball_or_club_cascade}
 
-The \"normal\" 5 club cascade is juggled with double selfs. Usually long
-before that you learn to juggle 5 balls.
+![](5-balls.svg "5-balls.svg")
 
-The patterns for practicing double selfs and for preparing you for each
-5-object pattern are mostly the same.
-
+-   [501](501 "wikilink")
 -   [Shower 51](Shower_51 "wikilink")
 -   [Snake 505050](Snake_505050 "wikilink")
 -   [Solo 552](Solo_552 "wikilink")
 -   [Solo 5551](Solo_5551 "wikilink")
 -   [Solo 55550](Solo_55550 "wikilink")
+
+With clubs:
+
+The \"normal\" 5 club cascade is juggled with double selfs, usually long
+after learning the 5 ball cascade. The patterns for practicing double
+selfs and for preparing you for each 5-object pattern are mostly the
+same.
 
 ## Triple Selfs in Solo Patterns {#triple_selfs_in_solo_patterns}
 

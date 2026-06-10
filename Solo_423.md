@@ -1,3 +1,5 @@
+This is one of the first patterns you want to try for
+
 [Siteswap](Siteswap "wikilink"): 423
 
 [Animation and diagrams](https://passist.org/siteswap/423?jugglers=1)

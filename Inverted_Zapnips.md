@@ -49,7 +49,6 @@ sequence of throws for after the switch.
 
 ### FZzPz - 47522 {#fzzpz___47522}
 
-     
     A 1|1: P z F Z z
     B 1|1:  Z z P z F
 
@@ -61,7 +60,6 @@ Notation](Pattern_Start_Notation "wikilink") ; P=[pass](pass "wikilink")
 
 ### FZzPz - 74252 {#fzzpz___74252}
 
-     
     A 1|1: P z z F Z
     B 1|1:  F Z P z z
 
@@ -73,7 +71,6 @@ Notation](Pattern_Start_Notation "wikilink") ; P=[pass](pass "wikilink")
 
 ### ZFZzF - 55244 {#zfzzf___55244}
 
-     
     A 1|1: Z z F Z F 
     B 1|1:  Z F Z z F
 

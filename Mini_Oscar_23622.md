@@ -1,3 +1,4 @@
+← Back to [Selfs and Passes](Selfs_and_Passes "wikilink") ←
 [thumb\|upright=1\|Just like his dad](File:Baby-oscar.png "wikilink")
 This is a 3 club pattern for which one stands pretty close together, so
 one can hand over a club to the other person.

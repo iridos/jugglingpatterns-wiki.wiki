@@ -19,7 +19,7 @@ Sequence: A starts with 4 clubs and has straight passes, B starts with 3
 clubs and has crossing passes.
 
     A 2|2: P S S H H
-    B 1|1:  H H P S S
+    B 1|2:  H H P S S
 
 P=[pass](pass "wikilink")
 
@@ -33,7 +33,7 @@ running out of clubs. So if B only catches all passes without throwing
 to A, A can get used to the new sequence without the stress of having to
 catch incoming passes.
 
-Version with heffs: `{{Template:AnimateSiteswap|778686}}`{=mediawiki}
+Version with heffs: `{{Template:AnimateSiteswap|78686}}`{=mediawiki}
 
 Version with triple,single selfs:
 
@@ -41,16 +41,50 @@ Sequence: A starts with 4 clubs and has straight passes, B starts with 3
 clubs and has crossing passes.
 
     A 2|2: P S S T S
-    B 1|1:  T S P S S
+    B 1|2:  T S P S S
 
 ```{=mediawiki}
-{{Template:AnimateSiteswap|77a666}}
+{{Template:AnimateSiteswap|7a666}}
 ```
 ## Next Patterns {#next_patterns}
 
 Other patterns of the [Popcorn Family](Popcorn_Family "wikilink")
 
-## Compatible Patterns {#compatible_patterns}
+## Compatible Patterns - Spice Up Your Popcorn! {#compatible_patterns___spice_up_your_popcorn}
+
+7-club patterns:
+
+based on the 4,4 Popcorn with heff, heff, pass, self, self, you can do
+many things differently with your local pattern - or change passes to
+double passes or zaps.
+
+### Double Pass {#double_pass}
+
+This pattern may be easier than the actual 4,4-5-count popcorn and fit
+well between [Why Not](Why_Not "wikilink") and [6-count popcorn (double
+passes, half
+syncronous)](6-count_popcorn_(double_passes,_half_syncronous) "wikilink")
+
+-   instead of heff, pass do self, doublepass \--\> dpass, self, self,
+    self, heff
+
+### Triple Selfs {#triple_selfs}
+
+-   best-konwn case: do triple, self instead of heff, heff for the
+    5,3-popcorn
+-   promote the first heff vs the self, so self, heff \--\> triple, flip
+-   promote the 2nd heff against the flip from the pattern before:
+    triple, triple, zip, pass, self: a7a62
+-   another triple, triple combo, after which you are left with two
+    clubs for a self-zip: triple triple pass zip self: a67a2
+
+### Flips
+
+-   throw heff, flip instead of self, self
+
+## Zaps
+
+-   throw a late zap instead of a pass, i.e. pass, self \--\> heff, zap
 
 5-club patterns:
 

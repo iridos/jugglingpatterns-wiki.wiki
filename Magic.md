@@ -14,3 +14,6 @@ Example:
 
 ![ Siteswap diagram of 531. The 3 is [magic](magic "wikilink")
 ](531-siteswap.svg " Siteswap diagram of 531. The 3 is magic ")
+
+You can do [color coding](color_coding "wikilink") with objects that are
+magic.

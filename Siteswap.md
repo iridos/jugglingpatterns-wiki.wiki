@@ -14,61 +14,6 @@ e.g. a \"4\" means the object thrown in this beat will be thrown again 4
 beats later. \--\> Throws in a 3-ball cascade are a \"3\", throws in a
 4-ball fountain are a \"4\" and so on.
 
-## Throw Heights {#throw_heights}
-
-The siteswap numbers roughly represent the time between throws and hence
-higher numbers mean higher throws.
-
-The distance that an accelerated object travels is quadratic with time,
-and the same is true here. A throw with siteswap \"5\" would be about 25
-times as high as one with siteswap \"1\".
-
-In general, you can roughly imagine the heights of a siteswap \"n\" as
-that of the n-object cascade/fountain. With the addition, that mixing
-high throws and low throws does tend to make the high throws higher and
-the low throws lower compared to patterns with just one type of throw.
-
--   **A throw of siteswap N is similar to the throw of the N-object
-    cascade/fountain**
-
-Can you tell, what kind of throws siteswap
-[2](Siteswap_Throw_2 "wikilink"), [1](Siteswap_Throw_1 "wikilink") and
-[0](Siteswap_Throw_0 "wikilink") are?
-
-# Overview of Types {#overview_of_types}
-
--   **two handed siteswaps**
-    -   vanilla siteswap - each hand throws on a separate beat
-        (=asynchronous)
-    -   synchronous siteswap two hand siteswaps - both hands throw on
-        the same beat
--   **4-handed passing siteswaps**
-    -   asynchronous siteswaps - each hand throws on a separate beat
-    -   partially synchronous siteswaps
-        -   both right hands throw at the same time
-        -   right hand of A and left hand of B throw at the same time
-        -   both hands of A and both hands of B throw at the same time
-    -   fully synchronous siteswaps - all hands throw at the same time
--   **more than 4 hands**
-    -   even more combinations of hands throwing asynchronous or in sync
-        than for 4 hands, but same system of forming possible
-        combinations as above
-
-# 2-Handed Vanilla Siteswap {#handed_vanilla_siteswap}
-
-Siteswap that describes \"normal\" juggling patterns of the type of the
-3 ball cascade or 4 ball fountain are called **vanilla siteswap**.
-
-Because we only describe these patterns, vanilla siteswap has some some
-additional rules:
-
--   **only one object can land on any beat** (= no multiplexes)
--   **each hand throws on a separate beat** (= only one object is thrown
-    on each beat = no synchronous patterns)
-
-There are extensions to the notation that allow siteswap to handle
-multiplex and synchronous patterns.
-
 ## Example: 3-object cascade {#example_3_object_cascade}
 
 This is the normal 3 ball cascade with two hands. Each arrow points to
@@ -95,6 +40,68 @@ The last three dashes represent throws that have not been made yet.
 Notation: The throw sequence is 3333333333. One shortens a pattern to
 the shortest non-repeating part of the sequence, so siteswap for the
 3-ball cascade is written as \"3\".
+
+## Throw Heights {#throw_heights}
+
+The siteswap numbers roughly represent the time between throws and hence
+higher numbers mean higher throws.
+
+The distance that an accelerated object travels is quadratic with time,
+and the same is true here. A throw with siteswap \"5\" would be about 25
+times as high as one with siteswap \"1\".
+
+In general, you can roughly imagine the heights of a siteswap \"n\" as
+that of the n-object cascade/fountain. With the addition, that mixing
+high throws and low throws does tend to make the high throws higher and
+the low throws lower compared to patterns with just one type of throw.
+This is because we try to choose the easiest way to juggle the siteswap.
+Doing very high throws is difficult and also to do the lower throws very
+fast is difficult.
+
+-   **A throw of siteswap N is similar to the throw of the N-object
+    cascade/fountain**
+
+Can you tell, what kind of throws one-juggler, i.e. 2-handed siteswap
+[2](Siteswap_Throw_2 "wikilink"), [1](Siteswap_Throw_1 "wikilink") and
+[0](Siteswap_Throw_0 "wikilink") are?
+
+# 2-Handed Vanilla Siteswap {#handed_vanilla_siteswap}
+
+Siteswap that describes \"normal\" juggling patterns of the type of the
+3 ball cascade or 4 ball fountain are called **vanilla siteswap**.
+
+Because we only describe these patterns, vanilla siteswap has some some
+additional rules:
+
+-   **only one object can land on any beat** (= no multiplexes)
+-   **each hand throws on a separate beat** (= only one object is thrown
+    on each beat = no synchronous patterns)
+
+There are extensions to the notation that allow siteswap to handle
+multiplex and synchronous patterns.
+
+# Overview of Types {#overview_of_types}
+
+-   **two handed siteswaps**
+    -   vanilla siteswap - each hand throws on a separate beat
+        (=asynchronous)
+    -   synchronous siteswap two hand siteswaps - both hands throw on
+        the same beat
+-   **4-handed passing siteswaps**
+    -   asynchronous siteswaps - each hand throws on a separate beat
+    -   partially synchronous siteswaps
+        -   both right hands throw at the same time
+        -   right hand of A and left hand of B throw at the same time
+        -   both hands of A and both hands of B throw at the same time
+    -   fully synchronous siteswaps - all hands throw at the same time
+-   **more than 4 hands**
+    -   even more combinations of hands throwing asynchronous or in sync
+        than for 4 hands, but same system of forming possible
+        combinations as above
+    -   Using vanilla siteswap (each hand gets its own beat) becomes
+        less and less feasible with more than 4 hands: The number of
+        throw heights increases with more hands, so even for 6 hands one
+        has passes with heights of 3.33 and 3.66 one-person beats.
 
 ## Why is it Called Siteswap {#why_is_it_called_siteswap}
 

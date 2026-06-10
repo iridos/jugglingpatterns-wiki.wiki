@@ -1,10 +1,9 @@
 ← Back to [Zapnips (Zaps on Parsnips)
 Family](Zapnips_(Zaps_on_Parsnips)_Family "wikilink") ←
 
-**Parsnip\'s Brother Zapnips**: These patterns are based on [The ugly
-brother of parsnip -
-77272](The_ugly_brother_of_parsnip_-_77272 "wikilink") (PPPzz with 5
-clubs)
+**Parsnip\'s Brother Zapnips**: These patterns are based on [The brother
+of parsnip - 77272](The_brother_of_parsnip_-_77272 "wikilink") (PPPzz
+with 5 clubs)
 
 General rule: in any pattern, you can
 
@@ -17,8 +16,8 @@ You can swap between any of these patterns while juggling.
 
 ### Base Pattern {#base_pattern}
 
--   [The ugly brother of parsnip -
-    77272](The_ugly_brother_of_parsnip_-_77272 "wikilink")
+-   [The brother of parsnip -
+    77272](The_brother_of_parsnip_-_77272 "wikilink")
 
 The local base pattern sequence of Parsnip for a juggler is PPPzz (Pass,
 Pass, Pass, zip, zip).

@@ -31,12 +31,25 @@ done with a hold instead of a [flip](flip "wikilink") in the sequence.
 
 Do you see how friendly it is?
 
--   One juggler does straight passes, the other does diagonal passes
+-   One juggler does straight zaps, the other does diagonal zaps
 
 Sequence: self, zap, hold
 
+Juggler A starts with zap, flip, self and does crossing zaps. Juggler B
+starts half a one-person beat later and reacts to the incoming zap with
+self, zap, hold:
+
+    A 1|2  zap    hold    self
+    B 1|1     self    zap    hold
+
+The \"hold\" is a non-action on the hand that will later do the flip in
+this pattern.
+
 Basically, one juggler just waits for the incoming zap and reacts with
-\"self, zap\".
+\"self, zap\". One juggler always throws straight, the other diagonal.
+(Actually I find this pattern confusing without the flip, because the
+action on one hand is missing - but this might also just be because I
+did Killer Bunny with the flip for a lot)
 
 Make sure your self is high and goes far enough to the side so that you
 have enough space to throw a clean zap underneath the self.
@@ -56,6 +69,13 @@ called **Killer Bunny**
 
 Sequence: self, zap, flip
 
+Juggler A starts with zap, flip, self and does crossing zaps. Juggler B
+starts half a one-person beat later and reacts to the incoming zap with
+self, zap, flip:
+
+    A 1|2  zap    flip    self
+    B 1|1     self    zap    flip 
+
 Try to get the pattern somewhat stable without doing the flip, then try
 to do the flip. This pattern is compatible with \"[Lame
 Duck](Lame_Duck "wikilink")\", i.e. zap-zip-zip. If doing the flip seems
@@ -67,7 +87,7 @@ that until the speed at wich you get the club roughly fits the speed of
 the pattern.
 
 ```{=mediawiki}
-{{Template:AnimateSiteswap|645}}
+{{Template:AnimateSiteswap|564}}
 ```
 ## Compatible Patterns {#compatible_patterns}
 
@@ -78,6 +98,7 @@ For all patterns that are compatible and have single passes:
 There are two variants: straight zaps vs straight passes or diagonal
 zaps vs diagonal passes. Diagonal is probably a bit easier, because then
 both just have to throw far enough outside.
+
 ![](passes_vs_zaps.svg "passes_vs_zaps.svg")
 
 When both throw straight, there is no such clear-cut best option to

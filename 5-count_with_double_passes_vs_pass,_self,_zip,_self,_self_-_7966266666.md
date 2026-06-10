@@ -7,6 +7,10 @@ The patterns differ in which side of the pattern has a self-zip to
 create a matching pattern of double passes with single passes that
 resembles a 5-count
 
+This pattern has the problem that the juggler with the single passes has
+to throw back the same club they received as a double pass making it
+harder to turn wrong-end clubs
+
 ## Pre-requisite {#pre_requisite}
 
 -   solid 3 club cascade for both sides, more specifically

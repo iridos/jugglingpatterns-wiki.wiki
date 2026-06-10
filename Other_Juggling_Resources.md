@@ -1,10 +1,12 @@
 There are various other juggling resources, that I will try to collect
 here.
 
-## Pattern collections {#pattern_collections}
+## Pattern Collections {#pattern_collections}
 
 -   [Library of Juggling](https://libraryofjuggling.com/)
 -   [Aidan Burns Highgate Collection](http://www.juggle.me.uk/passing/)
+-   [Madison Area Jugglers Pattern
+    Book](https://jugglingedge.com/pdf/Madison_Patterns_V1-2.pdf)
 -   [Ben Beevers Guide to Juggling
     Patterns](https://www.jugglingedge.com/pdf/BenBeeversGuidetoJugglingPatterns.pdf)
 -   \"James Francis Passing Spreadsheet\" - (as a [google docs

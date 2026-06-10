@@ -1,4 +1,4 @@
-Pre-requisite: [Throwing first Zaps](Throwing_first_Zaps "wikilink")
+← Back to overview [Beginning Zaps](Beginning_Zaps "wikilink") ←
 
 ## Pre-requisite {#pre_requisite}
 
@@ -45,4 +45,4 @@ hand.
 
 ## Next Patterns {#next_patterns}
 
-[5-club 1-count with zaps](5-club_1-count_with_zaps "wikilink")
+-   [Zap Zap zip - 552](Zap_Zap_zip_-_552 "wikilink")

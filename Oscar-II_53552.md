@@ -1,3 +1,5 @@
+← Back to [Selfless Passing](Selfless_Passing "wikilink") ←
+
 ## Patterns to do Before this one {#patterns_to_do_before_this_one}
 
 -   [Oscar 53642](Oscar_53642 "wikilink")

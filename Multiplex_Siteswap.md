@@ -16,7 +16,7 @@ hands).
 Like for example
 
 -   `[45]21` [→ see animated gif on
-    jugglinglab.org](https://jugglinglab.org/anim?&#91;45&#93;21)
+    jugglinglab.org](https://jugglinglab.org/anim?%5B45%5D21)
 
 Here 2 and 1 both end on the same beat and in the same hand. The \"2\"
 is just held after the throw, the second ball is zipped into that hand.
@@ -24,7 +24,7 @@ is just held after the throw, the second ball is zipped into that hand.
 For swapping sites with the multiplex site, you swap sites with \*one\*
 of the two numbers in brackets. So for example from `[45]21` you could
 swap 2 to the left with 4 and would get `[35]31` ([→ see animated gif on
-jugglinglab.org](https://jugglinglab.org/anim?&#91;35&#93;31)).
+jugglinglab.org](https://jugglinglab.org/anim?%5B35%5D31)).
 
 Again, for practical real-world juggling purposes, you can only end up
 on multiplexes inside the bracket that you have actually learned how to

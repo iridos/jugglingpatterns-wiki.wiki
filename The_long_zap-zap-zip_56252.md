@@ -42,18 +42,29 @@ from B.
 Sequence: A begins and throws diagonal zaps, B throws straight zaps.
 Each juggler has one club in each hand.
 
+It helps (at least it helps me) to think of the sequence as
+zap,zap,zip,zip,self.
+
     A 1|1: zap,     zip,    zip,    self,   zap, ...
     B 1|1:      self,   zap,    zap,    zip,    zip, ...
 
 ## Additional Things to Do {#additional_things_to_do}
 
--   As usual, you can do the zip behind your back
+-   As usual, you can (should) do one zip behind your back
 
 ## Similar Patterns {#similar_patterns}
 
 You can replace the sequence \"zip,zip\" with \"pass, pass\" and get
 [56757](https://passist.org/siteswap/56757?jugglers=2) with two more
 clubs. This pattern can be seen as a much easier trainings pattern that.
+
+## Next Patterns {#next_patterns}
+
+With one club more and a pass instead of a zip:
+
+-   [Gespenst 57562](Gespenst_57562 "wikilink")
+-   [Double-zap-triple-zip-double-self
+    5256262](Double-zap-triple-zip-double-self_5256262 "wikilink")
 
 ## [Compatible Patterns](Compatible_Patterns "wikilink") {#compatible_patterns}
 
@@ -62,7 +73,8 @@ clubs. This pattern can be seen as a much easier trainings pattern that.
 same number of clubs, i.e. you can switch patterns
 
 -   57242 (1x early single)
--   27227 (2x early single or \"brother of inverted parsnip\")
+-   27227 (2x early single or \"[brother of inverted
+    parsnip](brother_of_inverted_parsnip "wikilink")\")
 
 ### 6 club patterns {#club_patterns_1}
 

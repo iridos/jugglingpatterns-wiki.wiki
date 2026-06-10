@@ -1,5 +1,7 @@
-[thumb\|upright=1.3\|I do not know where the weird name comes from, but
-here we are](File:coconut-laden-swallow.webp "wikilink")
+[thumb\|upright=1.3\|Are you suggesting that coconuts migrate?\
+Not at all. They could be carried.\
+What? A swallow carrying a
+coconut?](File:coconut-laden-swallow.webp "wikilink")
 
 ## Patterns to do before this one {#patterns_to_do_before_this_one}
 
@@ -19,7 +21,8 @@ any pass. And switch back out into the one-count, when the pattern
 starts to become unstable.
 
 Hence, I find the most logical start the start that resembles that of
-the 5-club one-count.
+the 5-club one-count - or start with 5 club one-count and then switch
+into this pattern.
 
 The throws in `[]` brackets only happen at the start. In the pattern,
 both jugglers always have the sequence \"pass, self, zip\". Just as in

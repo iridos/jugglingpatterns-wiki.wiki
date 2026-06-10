@@ -6,8 +6,9 @@ parsnip](File:Zapnips.svg "wikilink")
 **Zapnips**: These patterns are based on [Parsnip](Parsnip "wikilink")
 (PPzPz with 5 clubs)
 
-This page and its patterns are part of the [Zapnips
-Family](Zapnips_Family "wikilink") type of patterns and their namesake.
+This page and its patterns are part of the [Zapnips (Zaps on Parsnips)
+Family](Zapnips_(Zaps_on_Parsnips)_Family "wikilink") type of patterns
+and their namesake.
 
 General rule: in any pattern, you can
 
@@ -106,10 +107,10 @@ Notation](Pattern_Start_Notation "wikilink") ; P=[pass](pass "wikilink")
 And this can of course be combined with Flip-Zap on the ramaining
 Pass-Zip:
 
-### SZZFZ - 55564 {#szzfz___55564}
+### SZZFZ - 55564 (Funky Magazine Rack) {#szzfz___55564_funky_magazine_rack}
 
-    A 1|1: Z Z F Z S
-    B 1|2:  F Z S Z Z
+    A 1|2: Z Z F Z S
+    B 1|1:  F Z S Z Z
 
 A 1\|1 and B 1\|2: see [Pattern Start
 Notation](Pattern_Start_Notation "wikilink") ; P=[pass](pass "wikilink")
