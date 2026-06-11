@@ -14,7 +14,7 @@ arriving at the partner. They are often just called **passes**.
 "assymetric", one of passer is supposed to be far more advanced than the
 other, who needs no previous experience.
 
-![throwing-a-pass.svg](https://raw.githubusercontent.com/iridos/jugglingpatterns-wiki/main/images/throwing-a-pass.svg)
+![Throwing-a-pass.svg](https://raw.githubusercontent.com/iridos/jugglingpatterns-wiki/main/images/Throwing-a-pass.svg)
 It is not necessary to be able to juggle 3 clubs alone (for the
 "beginner" side of the patterns when assymetric)
 

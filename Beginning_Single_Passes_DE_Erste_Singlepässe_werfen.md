@@ -7,7 +7,7 @@ bezeichnet sind, sollte einer der Passer schon deutlich
 fortgeschrittener als der andere sein. Der andere braucht muss keine
 Jongliererfahrung haben.
 
-![throwing-a-pass.png](https://raw.githubusercontent.com/iridos/jugglingpatterns-wiki/main/images/throwing-a-pass.png)
+![Throwing-a-pass.png](https://raw.githubusercontent.com/iridos/jugglingpatterns-wiki/main/images/Throwing-a-pass.png)
 
 Außerdem muss man nicht 3 Keulen allein jonglieren können (bei
 asymmetrischen Mustern auf der "Einsteiger"-Seite)

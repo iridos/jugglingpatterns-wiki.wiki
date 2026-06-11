@@ -1,7 +1,7 @@
-![coconut-laden-swallow.webp you suggesting that coconuts migrate?  
+![Coconut-laden-swallow.webp you suggesting that coconuts migrate?  
 Not at all. They could be carried.  
 What? A swallow carrying a
-coconut?](https://raw.githubusercontent.com/iridos/jugglingpatterns-wiki/main/images/coconut-laden-swallow.webp)
+coconut?](https://raw.githubusercontent.com/iridos/jugglingpatterns-wiki/main/images/Coconut-laden-swallow.webp)
 
 ## Patterns to do before this one
 

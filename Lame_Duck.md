@@ -1,5 +1,5 @@
-![lameduck.webp duck does not want to move
-fast](https://raw.githubusercontent.com/iridos/jugglingpatterns-wiki/main/images/lameduck.webp)
+![Lameduck.webp duck does not want to move
+fast](https://raw.githubusercontent.com/iridos/jugglingpatterns-wiki/main/images/Lameduck.webp)
 
 The "Lame Duck" is a very simple passing pattern with only three clubs
 to replace [Killer Bunny](Killer_Bunny "wikilink") in patterns with more

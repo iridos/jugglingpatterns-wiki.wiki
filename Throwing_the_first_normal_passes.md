@@ -18,9 +18,9 @@ Holding the club before a throw:
 
 Throw one club back and forth. All passes go straight. When throws on
 one hand look good, practice passes from the other hand.
-![throwing-a-pass.png Juggler A passes a club to B. Intermediate
+![Throwing-a-pass.png Juggler A passes a club to B. Intermediate
 positions of the club are
-shown.](https://raw.githubusercontent.com/iridos/jugglingpatterns-wiki/main/images/throwing-a-pass.png)
+shown.](https://raw.githubusercontent.com/iridos/jugglingpatterns-wiki/main/images/Throwing-a-pass.png)
 
 - Always hold an open hand as a target for the thrower at or a bit above
   shoulder height. The space between thumb and index finger should show

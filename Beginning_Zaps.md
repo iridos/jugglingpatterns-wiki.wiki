@@ -6,7 +6,7 @@ alt="German_flag.svg" />
 How to begin club passing with a throw called "zap", even if you cannot
 juggle three clubs yet.
 
-![one-zap2.png](https://raw.githubusercontent.com/iridos/jugglingpatterns-wiki/main/images/one-zap2.png)
+![One-zap2.png](https://raw.githubusercontent.com/iridos/jugglingpatterns-wiki/main/images/One-zap2.png)
 
 In juggling passing patterns, [zaps](zap "wikilink") are fast, low
 passes in which the club doesn't turn. The exercises begin with "nice"

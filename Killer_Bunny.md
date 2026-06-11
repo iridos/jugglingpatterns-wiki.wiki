@@ -22,8 +22,8 @@ Each passer reacts on an the incoming pass with "self, zap" (or rather
 
 ## Friendly Killer Bunny
 
-![friendly-killer-bunny.webp killer bunny can kill your time at
-most](https://raw.githubusercontent.com/iridos/jugglingpatterns-wiki/main/images/friendly-killer-bunny.webp)
+![Friendly-killer-bunny.webp killer bunny can kill your time at
+most](https://raw.githubusercontent.com/iridos/jugglingpatterns-wiki/main/images/Friendly-killer-bunny.webp)
 
 The Friendly Killer Bunny is the same pattern as the Killer Bunny, but
 done with a hold instead of a [flip](flip "wikilink") in the sequence.
@@ -58,8 +58,8 @@ is forcing you to throw the zap early.
 
 ## Killer Bunny
 
-![killer-bunny.webp mess wid da bunny, cuz it's a
-killah](https://raw.githubusercontent.com/iridos/jugglingpatterns-wiki/main/images/killer-bunny.webp)
+![Killer-bunny.webp mess wid da bunny, cuz it's a
+killah](https://raw.githubusercontent.com/iridos/jugglingpatterns-wiki/main/images/Killer-bunny.webp)
 
 The same pattern as above, but instead of waiting holding 2 clubs, you
 can do a full-turn [flip](flip "wikilink") with the club in the hand

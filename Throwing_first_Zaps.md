@@ -65,11 +65,11 @@ mouse/finger:
 zap or
 not…](https://raw.githubusercontent.com/iridos/jugglingpatterns-wiki/main/images/How_not_to_throw_zaps.jpg)
 
-![one-zap-no1.png thrown
-downwards](https://raw.githubusercontent.com/iridos/jugglingpatterns-wiki/main/images/one-zap-no1.png)
+![One-zap-no1.png thrown
+downwards](https://raw.githubusercontent.com/iridos/jugglingpatterns-wiki/main/images/One-zap-no1.png)
 
-![one-zap-no2.png turns too
-much](https://raw.githubusercontent.com/iridos/jugglingpatterns-wiki/main/images/one-zap-no2.png)
+![One-zap-no2.png turns too
+much](https://raw.githubusercontent.com/iridos/jugglingpatterns-wiki/main/images/One-zap-no2.png)
 
 - club turns or turns too much
   - Try the throw where you hold the club horizontally. If it turns a

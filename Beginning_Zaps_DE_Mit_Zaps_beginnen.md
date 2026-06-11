@@ -1,4 +1,4 @@
-![one-zap2.png](https://raw.githubusercontent.com/iridos/jugglingpatterns-wiki/main/images/one-zap2.png)
+![One-zap2.png](https://raw.githubusercontent.com/iridos/jugglingpatterns-wiki/main/images/One-zap2.png)
 
 [Zaps](Zap "wikilink") sind schnelle, niedrige Pässe, bei denen sich die
 Keule nicht dreht. Die Übungen beginnen mit „sanften“ (etwas

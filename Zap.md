@@ -1,4 +1,4 @@
-![one-zap2.png](https://raw.githubusercontent.com/iridos/jugglingpatterns-wiki/main/images/one-zap2.png)
+![One-zap2.png](https://raw.githubusercontent.com/iridos/jugglingpatterns-wiki/main/images/One-zap2.png)
 
 A **zap** is a throw to another person in which the club turns very
 little or not at all. Zaps are faster than normal passes.
