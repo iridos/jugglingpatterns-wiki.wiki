@@ -1,12 +1,12 @@
 This pattern is part of the [Selfs and
 Passes](Selfs_and_Passes "wikilink") series.
 
-## Patterns to do before this one {#patterns_to_do_before_this_one}
+## Patterns to do before this one
 
--   stable 3 club cascade
--   [5-club 1-count](5-club_1-count "wikilink")
+- stable 3 club cascade
+- [5-club 1-count](5-club_1-count "wikilink")
 
-## Pass-Pass-Self {#pass_pass_self}
+## Pass-Pass-Self
 
 This pattern is [period](period "wikilink") 3, so all throws with
 siteswap 3 (i.e. all throws) become [magic](magic "wikilink"). That
@@ -36,6 +36,6 @@ P=[pass](pass "wikilink")
 
 S=[self](self "wikilink")
 
-## Next Patterns {#next_patterns}
+## Next Patterns
 
 [Bookends - PPSPS](Bookends_-_PPSPS "wikilink")

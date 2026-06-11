@@ -1,14 +1,14 @@
 ← Back to [Double Passes](Double_Passes#7_club_patterns "wikilink") ←
 
-**7-club Jim\'s 2-count** or **9669964** is an asynchronous pattern
+**7-club Jim's 2-count** or **9669964** is an asynchronous pattern
 consisting of selfs and double passes and one flip.
 
-## Patterns to do Before {#patterns_to_do_before}
+## Patterns to do Before
 
--   [7-club 2-count diagonal
-    (doubles)](7-club_2-count_diagonal_(doubles) "wikilink")
+- [7-club 2-count diagonal
+  (doubles)](7-club_2-count_diagonal_(doubles) "wikilink")
 
-## Pattern Description {#pattern_description}
+## Pattern Description
 
 One side throws straight double passes, the other throws diagonal double
 passes. With this start, A throws crossing passes and B throws straight
@@ -29,9 +29,6 @@ Notation](Pattern_Start_Notation "wikilink") ;
 
 dpass=[double pass](double_pass "wikilink") ;
 
-```{=mediawiki}
-{{Template:AnimateSiteswap|9669964}}
-```
-## Next Patterns {#next_patterns}
+## Next Patterns
 
--   [7-club why-not 9968926](7-club_why-not_9968926 "wikilink")
+- [7-club why-not 9968926](7-club_why-not_9968926 "wikilink")

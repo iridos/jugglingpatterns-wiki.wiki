@@ -1,7 +1,7 @@
-[thumb\|upright=1.3\|This duck does not want to move
-fast](File:lameduck.webp "wikilink")
+![lameduck.webp duck does not want to move
+fast](https://raw.githubusercontent.com/iridos/jugglingpatterns-wiki/main/images/lameduck.webp)
 
-The \"Lame Duck\" is a very simple passing pattern with only three clubs
+The "Lame Duck" is a very simple passing pattern with only three clubs
 to replace [Killer Bunny](Killer_Bunny "wikilink") in patterns with more
 than two people, e.g. as
 [Zap-The-Lame-Duck](Zap-The-Lame-Duck "wikilink").
@@ -17,7 +17,3 @@ Siteswap: 522
 
     A 1|1   zap   zip   zip
     B 0|1     zip    zap   zip 
-
-```{=mediawiki}
-{{Template:AnimateSiteswap|522}}
-```

@@ -6,9 +6,9 @@ This is one of the first patterns you want to try for
 
 Sequence: heff, hold, self
 
-With a hold for the \"2\", this is probaly the simplest pattern with a
+With a hold for the "2", this is probaly the simplest pattern with a
 heff.
 
 There is a huge number of variations on that pattern, in which various
-things are done at the \"2\"... but also with the other throws - that
-googling \"423 variations\" will find.
+things are done at the "2"… but also with the other throws - that
+googling "423 variations" will find.

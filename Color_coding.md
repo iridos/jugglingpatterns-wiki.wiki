@@ -7,9 +7,9 @@ that do a specific combination of throws.
 So e.g. in a period 7 asynchronous 2-juggler pattern single spin passes
 are magic (because they have siteswap 7 and the throw lasts exactly one
 period). But also clubs in those kind of patterns that do a combination
-of \"zip, zap\" (siteswap 2 and 5 2+5=7) will always just do these two
+of "zip, zap" (siteswap 2 and 5 2+5=7) will always just do these two
 throws.
 
 Patterns that use color coding heavily:
 
--   [Oscar 53642](Oscar_53642 "wikilink")
+- [Oscar 53642](Oscar_53642 "wikilink")

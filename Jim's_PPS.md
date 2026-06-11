@@ -1,4 +1,4 @@
-This isn\'t a nice pattern due to the assymetries between jugglers. The
+This isn't a nice pattern due to the assymetries between jugglers. The
 asynchronous pattern has an even [period](period "wikilink") and that
 means each juggler has a different sequence.
 
@@ -6,11 +6,8 @@ Everyone does [Mild Madness (async)
 PPSPPZS](Mild_Madness_(async)_PPSPPZS "wikilink") instead, which feels
 much smoother.
 
-## Jim\'s PPS {#jims_pps}
+## Jim's PPS
 
-```{=mediawiki}
-{{Template:AnimateSiteswap|77477466}}
-```
 Asynchronous pattern sequence:
 
     A 1|2:  P   F   P   S

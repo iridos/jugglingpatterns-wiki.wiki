@@ -9,11 +9,15 @@ pattern by giving the object that is thrown a specific color.
 
 Example:
 
--   one-person 531: period 3, so the 3 is magic. Two objects are doing
-    5,1 all the time, one only does 3
+- one-person 531: period 3, so the 3 is magic. Two objects are doing 5,1
+  all the time, one only does 3
 
-![ Siteswap diagram of 531. The 3 is [magic](magic "wikilink")
-](531-siteswap.svg " Siteswap diagram of 531. The 3 is magic ")
+<figure>
+<img src="531-siteswap.svg"
+title=" Siteswap diagram of 531. The 3 is magic " />
+<figcaption> Siteswap diagram of 531. The 3 is <a href="magic"
+title="wikilink">magic</a> </figcaption>
+</figure>
 
 You can do [color coding](color_coding "wikilink") with objects that are
 magic.

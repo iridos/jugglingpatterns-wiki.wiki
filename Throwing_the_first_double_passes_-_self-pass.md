@@ -27,7 +27,7 @@ left hand:
     A: Pass, self, zip, self, zip, self
     B: self, zip, self, pass, self, zip
 
-## Compatible Patterns {#compatible_patterns}
+## Compatible Patterns
 
 If Juggler can throw 6-count popcorn. Here Juggler B throws 6-count
 popcorn. B starts at the same time as A with a self from their left

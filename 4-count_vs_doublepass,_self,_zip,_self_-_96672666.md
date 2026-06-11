@@ -1,16 +1,16 @@
-## Pre-requisite {#pre_requisite}
+## Pre-requisite
 
--   [Throwing the first double passes -
-    self-pass](Throwing_the_first_double_passes_-_self-pass "wikilink")
+- [Throwing the first double passes -
+  self-pass](Throwing_the_first_double_passes_-_self-pass "wikilink")
 
-## Sibling Pattern {#sibling_pattern}
+## Sibling Pattern
 
 This is the sibling pattern to [5-count vs doublepass, self, zip, self -
 9667266666](5-count_vs_doublepass,_self,_zip,_self_-_9667266666 "wikilink").
 The difference between the patterns is, which side has only selfs
 between passes and which has a self-zip in the sequence.
 
-## Pattern Description {#pattern_description}
+## Pattern Description
 
 This is the 4-count version of [5-count vs doublepass, self, zip, self -
 9667266666](5-count_vs_doublepass,_self,_zip,_self_-_9667266666 "wikilink").
@@ -44,26 +44,23 @@ S = [self](self "wikilink")
 
 Z = [zip](zip "wikilink")
 
-```{=mediawiki}
-{{Template:AnimateSiteswap|96672666}}
-```
-## Additional Things To Do {#additional_things_to_do}
+## Additional Things To Do
 
--   Juggler with single passes can throw [early
-    doubles](early_double "wikilink"), if the pattern feels comfortable.
--   The side with single passes and 4 regular selfs can replace the 3
-    selfs with [441](441 "wikilink") (heff, heff, zip) or
-    [531](531 "wikilink") (triple, self, zip)
--   The self-zip can be switched against \[\[flip\]-flip
--   The zip can be done behind the back
+- Juggler with single passes can throw [early
+  doubles](early_double "wikilink"), if the pattern feels comfortable.
+- The side with single passes and 4 regular selfs can replace the 3
+  selfs with [441](441 "wikilink") (heff, heff, zip) or
+  [531](531 "wikilink") (triple, self, zip)
+- The self-zip can be switched against \[\[flip\]-flip
+- The zip can be done behind the back
 
-## Next Patterns {#next_patterns}
+## Next Patterns
 
-### Similar Symmetric Patterns {#similar_symmetric_patterns}
+### Similar Symmetric Patterns
 
 In this pattern, we have two different roles. Adding or removing one
 self from the pattern, we get patterns where both jugglers get to have
 both roles in sequence:
 
--   96672666 [1](https://passist.org/siteswap/96672666?jugglers=2)
--   966726 [2](https://passist.org/siteswap/966726?jugglers=2)
+- 96672666 [1](https://passist.org/siteswap/96672666?jugglers=2)
+- 966726 [2](https://passist.org/siteswap/966726?jugglers=2)

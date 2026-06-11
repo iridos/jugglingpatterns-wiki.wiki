@@ -1,23 +1,20 @@
-## Sibling Pattern {#sibling_pattern}
+## Sibling Pattern
 
--   [The Real 5-club Why-not](The_Real_5-club_Why-not "wikilink")
+- [The Real 5-club Why-not](The_Real_5-club_Why-not "wikilink")
 
 This just has the sequence of the three throws changed. Both feel
 extremely similar to me.
 
-In one you throw \"Zap, Heff, zip\", in the other \"Heff, Zap, zip\".
+In one you throw "Zap, Heff, zip", in the other "Heff, Zap, zip".
 
-## Why this is the Real 5-club Why Not {#why_this_is_the_real_5_club_why_not}
+## Why this is the Real 5-club Why Not
 
 See explanation in [The Real 5-club
 Why-not](The_Real_5-club_Why-not "wikilink")
 
-## Pattern Description {#pattern_description}
+## Pattern Description
 
-```{=mediawiki}
-{{Template:AnimateSiteswap|582}}
-```
-Sequence: \"Heff, Zap, zip\".
+Sequence: "Heff, Zap, zip".
 
 This feels less intuitive to me than [The Real 5-club
 Why-not](The_Real_5-club_Why-not "wikilink"), but maybe because I have

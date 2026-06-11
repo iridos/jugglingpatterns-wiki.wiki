@@ -25,7 +25,3 @@ Throw Sequence:
 A 2\|2 and B 1\|2: see [Pattern Start
 Notation](Pattern_Start_Notation "wikilink") ; dP=[double
 pass](double_pass "wikilink") ; S=[Self](Self "wikilink") ;
-
-```{=mediawiki}
-{{Template:AnimateSiteswap|966}}
-```

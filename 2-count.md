@@ -1,10 +1,10 @@
 This pattern is part of the [Selfs and
 Passes](Selfs_and_Passes "wikilink") series.
 
-## Patterns to do before this one {#patterns_to_do_before_this_one}
+## Patterns to do before this one
 
--   stable 3 club cascade
--   [5-club 1-count](5-club_1-count "wikilink")
+- stable 3 club cascade
+- [5-club 1-count](5-club_1-count "wikilink")
 
 ## 2-count
 
@@ -28,9 +28,8 @@ S=[self](self "wikilink")
     A 1|2:  P S 
     B 1|2:  P S 
 
-## Next Patterns {#next_patterns}
+## Next Patterns
 
--   Any other patterns of the [Selfs and
-    Passes](Selfs_and_Passes "wikilink") series.
--   3 person feed: [2-count 4-count
-    Feed](2-count_4-count_Feed "wikilink")
+- Any other patterns of the [Selfs and
+  Passes](Selfs_and_Passes "wikilink") series.
+- 3 person feed: [2-count 4-count Feed](2-count_4-count_Feed "wikilink")

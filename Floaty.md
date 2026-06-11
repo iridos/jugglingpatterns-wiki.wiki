@@ -1,5 +1,5 @@
-The term \"floaty\" or rather \"floaty pass\" basically means that the
-pass is high for the number of turns the club does.
+The term "floaty" or rather "floaty pass" basically means that the pass
+is high for the number of turns the club does.
 
 Note that a high pass that is [overspun](overspun "wikilink"), too
 [long](long "wikilink") or too [short](short "wikilink") does not

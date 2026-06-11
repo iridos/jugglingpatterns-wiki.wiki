@@ -1,41 +1,35 @@
-```{=mediawiki}
-{{DISPLAYTITLE:Main Juggling Pattern Overview Page}}
-```
 Other languages: [Deutsch](Main_Page/DE_Startseite "wikilink")
-![](German_flag.svg "German_flag.svg"){width="30"}
+<img src="German_flag.svg" title="German_flag.svg" width="30"
+alt="German_flag.svg" />
 
 Backups of this wiki:
 
--   <https://github.com/iridos/jugglingpatterns-wiki/>
--   text of pages in github-wiki:
-    <https://github.com/iridos/jugglingpatterns-wiki/wiki> (hard to
-    sync, often outdated)
+- <https://github.com/iridos/jugglingpatterns-wiki/>
+- text of pages in github-wiki:
+  <https://github.com/iridos/jugglingpatterns-wiki/wiki> (hard to sync,
+  often outdated)
 
 The goal of this wiki is to provide a collection of juggling patterns,
-organized into \"learning paths\" that contain patterns of increasing
+organized into "learning paths" that contain patterns of increasing
 difficulty.
 
 The wiki tries to answer the question:
 
-```{=html}
 <center>
-```
-`<b>`{=html}\"What should I try learning next?\"`</b>`{=html}
 
-```{=html}
+<b>"What should I try learning next?"</b>
+
 </center>
-```
+
 and also:
 
-```{=html}
 <center>
-```
-`<b>`{=html}\"I want to learn this (for me right now difficult) pattern,
-how do I get there\"`</b>`{=html}
 
-```{=html}
+<b>"I want to learn this (for me right now difficult) pattern, how do I
+get there"</b>
+
 </center>
-```
+
 There are many other juggling resources, but most of them do either
 provide no difficulty rating - or neglegt that there is more than one
 type of difficulty that a juggling pattern can have. Here, I tried to
@@ -45,19 +39,19 @@ difficulty-types.
 Entry points are provided for each type of throw, as each kind of throw
 needs a different throwing technique.
 
-These entry points are labeled as \"Beginning with \[\...\]\" and
-primarily focus on building proficiency with a single throw type before
+These entry points are labeled as "Beginning with \[...\]" and primarily
+focus on building proficiency with a single throw type before
 progressing to more complex patterns that incorporate multiple throw
 types.
 
-## Solo and Passing Pattern Overview {#solo_and_passing_pattern_overview}
+## Solo and Passing Pattern Overview
 
-`<imagemap>`{=html}
-<File:Passing-pattern-overview.svg%7Cimg-fluid%7C900px%7Ccenter>\|
+<imagemap>
+![Passing-pattern-overview.svg%7Cimg-fluid%7C900px%7Ccenter](https://raw.githubusercontent.com/iridos/jugglingpatterns-wiki/main/images/Passing-pattern-overview.svg%7Cimg-fluid%7C900px%7Ccenter)\|
 
 rect 219 227 487 263 [Baby Dragon 756](Baby_Dragon_756 "wikilink") rect
 219 293 492 341 [Selfs,\_Zaps,\_Passes](Selfs,_Zaps,_Passes "wikilink")
-rect 1082 385 1217 460 [Jim\'s 4/2
+rect 1082 385 1217 460 [Jim's 4/2
 count](Selfs_and_Passes#Jim's_n-counts "wikilink") rect 72 260 179 338
 [Killer Bunny](Killer_Bunny "wikilink") rect 56 498 207 578 [Learning
 Selfs](Juggling_3_Objects_Alone "wikilink") rect 880 547 1034 627
@@ -78,9 +72,9 @@ Heffs](Beginning_Heffs "wikilink") rect 367 399 584 450 [Zaps and Passes
 36 252 130 [Zaps and Heffs](Zaps_and_Heffs "wikilink") rect 597 365 763
 398
 [Selfs_and_Passes#6_club_half-synchronous_patterns](Selfs_and_Passes#6_club_half-synchronous_patterns "wikilink")
-desc bottom-left `</imagemap>`{=html}
+desc bottom-left </imagemap>
 
-## Entry Patterns {#entry_patterns}
+## Entry Patterns
 
 These patterns are suitable for beginners. It helps a lot if one juggler
 is more experienced and can throw very nice, high and slow passes. All
@@ -97,7 +91,7 @@ image:one-pass-notext.svg \|link=Beginning Single Passes \| Beginning
 Single Passes image:selfs.svg \|link=Juggling 3 Objects Alone \|
 Juggling 3 Objects Alone
 
-## Single-Passes // Zaps {#single_passes_zaps}
+## Single-Passes // Zaps
 
 image:one-pass-notext.svg \|link=Selfless Passing \| Selfless Passing (4
 to 7 clubs) image:Zaps passes.svg \|link=Zaps and Passes (and Flips) \|
@@ -106,13 +100,13 @@ Selfs and Passes image:N-count-zaps.svg \|link=Selfs and Zaps\| Selfs
 and Zaps image:Zap-self-pass.svg \|link=Selfs, Zaps, Passes\| Selfs Zaps
 Passes
 
-## Theory \| Doubles: Double Passes; Heffs (Column Double Selfs) {#theory_doubles_double_passes_heffs_column_double_selfs}
+## Theory \| Doubles: Double Passes; Heffs (Column Double Selfs)
 
 image:Theory.svg \|link=Siteswap \| Siteswap - Juggling Math
 image:7-club-2-count.svg \|link=Double Passes \| Double Passes
 image:heffs_and_passes.svg \| link=Heffs \| Heffs
 
-## Other Juggling Resources {#other_juggling_resources}
+## Other Juggling Resources
 
 [Other Juggling Resources](Other_Juggling_Resources "wikilink")
 
@@ -120,4 +114,5 @@ image:heffs_and_passes.svg \| link=Heffs \| Heffs
 
 [Todo](Todo "wikilink") main page overview of unwritten pages
 
-<File:Wiki_rules.svg> \|link=Wiki Writing Advice \| Wiki Writing Rules
+![Wiki_rules.svg](https://raw.githubusercontent.com/iridos/jugglingpatterns-wiki/main/images/Wiki_rules.svg)
+\|link=Wiki Writing Advice \| Wiki Writing Rules

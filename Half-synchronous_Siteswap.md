@@ -10,9 +10,9 @@ juggler alone does not do synchronous throws with both hands.
 
 In these types of patterns it is not sufficient to just use a
 [siteswap](siteswap "wikilink") number to describe each throw, as more
-than one hand will catch on any beat. This is resolved by adding a \"p\"
-to passes. So a \"3\" is a normal self throw, that lands 3 beats later,
-a \"3p\" is a pass that lands in the partner\'s hand 3 beats later.
+than one hand will catch on any beat. This is resolved by adding a "p"
+to passes. So a "3" is a normal self throw, that lands 3 beats later, a
+"3p" is a pass that lands in the partner's hand 3 beats later.
 
 There are two ways used to sort these throws. Example here is the
 [2-count](2-count "wikilink"):

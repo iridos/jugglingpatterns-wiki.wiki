@@ -3,13 +3,13 @@ Passing](Selfless_Passing "wikilink") series of patterns. The series is
 increasing in difficulty, each higher difficulty level has one club more
 and one zip less.
 
-## Patterns to do before this one {#patterns_to_do_before_this_one}
+## Patterns to do before this one
 
 You probably want to do this after [parsnip](parsnip "wikilink"), as
 this pattern is of similar difficulty, but a bit strange because of the
 zip-zip.
 
-## Ugly Brother of Parsnip {#ugly_brother_of_parsnip}
+## Ugly Brother of Parsnip
 
 [Siteswap](Siteswap "wikilink"): 77272
 
@@ -24,6 +24,6 @@ P=[pass](pass "wikilink")
 
 Z=[zip](zip "wikilink")
 
-## Next Patterns {#next_patterns}
+## Next Patterns
 
 [PPPPZ](PPPPZ "wikilink")

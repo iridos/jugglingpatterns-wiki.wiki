@@ -8,7 +8,7 @@ of both jugglers throws at the same time.
 
 Because several hands throw on the same beat, you have to mark, which
 hand a throw is going to. For two jugglers, this is done by marking
-passes with a p, e.g. \"3p\".
+passes with a p, e.g. "3p".
 
 Example 4-count:
 

@@ -6,21 +6,19 @@ pattern.
 
 ### Examples
 
--   4-count
+- 4-count
 
-instead of
+instead of  
+    A) pass,     self,     self,     self,      pass,     self,     self,     self,    pass 
 
-:   A) pass,     self,     self,     self,      pass,     self,     self,     self,    pass 
+    B) pass,     self,     self,     self,      pass,     self,     self,     self,    pass 
 
-:   B) pass,     self,     self,     self,      pass,     self,     self,     self,    pass 
+you go  
+    pass,     self,     self,     self, doublepass,    self,     self,     self,    pass
 
-you go
+    pass,     self,     self,     self,      pass,     wait,     self,     self,    pass
 
-:   pass,     self,     self,     self, doublepass,    self,     self,     self,    pass
-
-:   pass,     self,     self,     self,      pass,     wait,     self,     self,    pass
-
-## Written as Siteswaps {#written_as_siteswaps}
+## Written as Siteswaps
 
 4-count is a half-synchronous [siteswap](siteswap "wikilink"), that can
 be written like this:

@@ -1,16 +1,16 @@
-This pattern is just the siteswap \"7\" distributed on 6 hands.
+This pattern is just the siteswap "7" distributed on 6 hands.
 Consequently, all throws are the same height.
 
--   [Animation and Diagrams on
-    passist.org](https://passist.org/siteswap/7?jugglers=3&hands=Ar-Bl-Cr-Al-Br-Cl)
+- [Animation and Diagrams on
+  passist.org](https://passist.org/siteswap/7?jugglers=3&hands=Ar-Bl-Cr-Al-Br-Cl)
 
-## Patterns to do before this one {#patterns_to_do_before_this_one}
+## Patterns to do before this one
 
--   Patterns from the [Selfless Passing](Selfless_Passing "wikilink")
-    series, at the very least a
-    -   [5-club 1-count](5-club_1-count "wikilink")
+- Patterns from the [Selfless Passing](Selfless_Passing "wikilink")
+  series, at the very least a
+  - [5-club 1-count](5-club_1-count "wikilink")
 
-## Pattern description {#pattern_description}
+## Pattern description
 
 In the pattern A always throws to B and B always throws to C, so there
 are two directions in which you can juggle the pattern.
@@ -28,8 +28,8 @@ the right hand.
 
 pass\*{A\|B\|C}: either a pass or a zap.
 
--   A,B,C have straight passes or
--   A,B crossing passes, C has straight passes
+- A,B,C have straight passes or
+- A,B crossing passes, C has straight passes
 
 The throws are 2.3 beats long, so usually they would be thrown as
 [zaps](zap "wikilink"), but I suggest starting out with high, lofty
@@ -41,30 +41,30 @@ Before you start, everyone should throw some test-passes. Passes to the
 hand closer to you must be rather shorter and maybe a bit behind the
 person. Make sure the throws go to a position so that they do not hit
 the receiver on the head when you start also watching out for your
-incoming passes ... and the receiver maybe more watches where their
-passes go. Passes to the far hand as seen from your position should
-obviously longer and if there are self throws in the pattern look like
-they go through the cascade of the next person. Take care that these
-throws can be in the way of the outgoing passes of the next juggler in
-the triangle and give each other feedback as to where to throw so that
-this isn\'t an issue
+incoming passes … and the receiver maybe more watches where their passes
+go. Passes to the far hand as seen from your position should obviously
+longer and if there are self throws in the pattern look like they go
+through the cascade of the next person. Take care that these throws can
+be in the way of the outgoing passes of the next juggler in the triangle
+and give each other feedback as to where to throw so that this isn't an
+issue
 
 This is one possible pattern to start learning getting passes from a
 different person than the person your throws go to. Doing the throws as
 lofty passes should enable you to
 
--   watch your throws and not kill or maim your fellow neighbor juggler
--   as a group learn where incoming passes hinder you from doing
+- watch your throws and not kill or maim your fellow neighbor juggler
+- as a group learn where incoming passes hinder you from doing
 
-## Variant Overview {#variant_overview}
+## Variant Overview
 
 You can throw this pattern:
 
--   clockwise or counter-clockwise
--   everyone doing straight throws or A and B doing crossing throws, C
-    doing straight throws
--   with passes or with zaps
+- clockwise or counter-clockwise
+- everyone doing straight throws or A and B doing crossing throws, C
+  doing straight throws
+- with passes or with zaps
 
-## Next patterns {#next_patterns}
+## Next patterns
 
 [6-handed 8-club 1-count](6-handed_8-club_1-count "wikilink")

@@ -1,22 +1,22 @@
-## Patterns to do before this one {#patterns_to_do_before_this_one}
+## Patterns to do before this one
 
 If you notice that passes of you or your partner get noticeably worse
 compared to easier patterns, go back to:
 
--   [5-club 1-count](5-club_1-count "wikilink") very good to fix your
-    throws, because it is so slow
--   [inverted parsnip](inverted_parsnip "wikilink") - \"selfless
-    passing\" - 4 club pattern.
+- [5-club 1-count](5-club_1-count "wikilink") very good to fix your
+  throws, because it is so slow
+- [inverted parsnip](inverted_parsnip "wikilink") - "selfless passing" -
+  4 club pattern.
 
-## Preliminary Practice {#preliminary_practice}
+## Preliminary Practice
 
 Start by practicing one side of the pattern first. Three clubs on and
 two hands
 
--   left hand of A and right hand of B, then
--   right hand of A and left hand of B
+- left hand of A and right hand of B, then
+- right hand of A and left hand of B
 
-## 6 club one-count {#club_one_count}
+## 6 club one-count
 
 [Siteswap](Siteswap "wikilink"): \<3p,3p\>
 
@@ -34,11 +34,11 @@ right side of the incoming pass. This forces your partner to not do a
 straight pass and can result in considerably worse passes that you
 receive.
 
-## Companion Pattern {#companion_pattern}
+## Companion Pattern
 
 [parsnip](parsnip "wikilink") - this is of similar difficulty. Good to
 practice both around the same time.
 
-## Next Patterns {#next_patterns}
+## Next Patterns
 
 See the [Selfless Passing](Selfless_Passing "wikilink") series.

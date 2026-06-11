@@ -1,6 +1,7 @@
 ← Back to [Selfs, Zaps, Passes](Selfs,_Zaps,_Passes "wikilink") ←
-[thumb\|The Baby Dragon 756  
-… isn't a dragon :(](image:BabyDragon.png "wikilink")
+![BabyDragon.png Baby Dragon 756  
+… isn't a dragon
+:(](https://raw.githubusercontent.com/iridos/jugglingpatterns-wiki/main/images/BabyDragon.png)
 
 ## Patterns to do before this one
 

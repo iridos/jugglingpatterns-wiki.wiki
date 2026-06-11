@@ -1,12 +1,12 @@
 ← Back to overview [Beginning Zaps](Beginning_Zaps "wikilink") ←
 
-## Pre-requisite {#pre_requisite}
+## Pre-requisite
 
--   [Throwing first Zaps](Throwing_first_Zaps "wikilink")
+- [Throwing first Zaps](Throwing_first_Zaps "wikilink")
 
 Remember to stand relatively close together.
 
-## Zap Zap Flip {#zap_zap_flip}
+## Zap Zap Flip
 
 A [flip](flip "wikilink") is a small throw to the same hand either doing
 a half or a full turn of the club. Here, it means a full turn.
@@ -24,7 +24,7 @@ The sequence is `zap,zap,flip` - and that keeps repeating, so
 `zap,zap,flip,zap,zap,flip,zap,zap,flip…` The first run of the sequence
 starts from the right hand, the 2nd then begins with the left hand.
 
-`A` does straight zaps and `B` does diagonal zaps (Actually it doesn\'t
+`A` does straight zaps and `B` does diagonal zaps (Actually it doesn't
 matter who does straight and who does diagonal as long as the person
 with 3 clubs starts and starts with a throw to the full hand of the
 other person)
@@ -35,14 +35,14 @@ is:
     A 1|2: zap(r)   zap(l)    flip(r)  | zap(l)    zap(r)    flip(l)             
     B 1|0: zap(r)   zap(l)    flip(r)  | zap(l)    zap(r)    flip(l)
 
-At the \"\|\" the throw sequence repeats, but starting from the other
+At the "\|" the throw sequence repeats, but starting from the other
 hand.
 
-## Additional Things To Do {#additional_things_to_do}
+## Additional Things To Do
 
--   Thumbroll instead of flip
--   Catch zap deliberately the wrong way around and do a half-flip
+- Thumbroll instead of flip
+- Catch zap deliberately the wrong way around and do a half-flip
 
-## Next Patterns {#next_patterns}
+## Next Patterns
 
--   [Zap Zap zip - 552](Zap_Zap_zip_-_552 "wikilink")
+- [Zap Zap zip - 552](Zap_Zap_zip_-_552 "wikilink")

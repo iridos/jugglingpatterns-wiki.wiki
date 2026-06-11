@@ -1,4 +1,4 @@
-[thumb\|upright=0.6](image:one-zap2.png "wikilink")
+![one-zap2.png](https://raw.githubusercontent.com/iridos/jugglingpatterns-wiki/main/images/one-zap2.png)
 
 A **zap** is a throw to another person in which the club turns very
 little or not at all. Zaps are faster than normal passes.
@@ -7,7 +7,7 @@ In [4-handed](2_juggler_vanilla_passing_siteswap "wikilink")
 [siteswap](siteswap "wikilink") notation, they are usually a 5 (or 2.5
 if divided by 2 for 2-hand beats)
 
-## Learning Zaps {#learning_zaps}
+## Learning Zaps
 
 If you have never thrown zaps, I suggest you start with [Beginning
 Zaps](Beginning_Zaps "wikilink") which has comparatively easy patterns

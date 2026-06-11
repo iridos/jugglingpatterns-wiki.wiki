@@ -20,16 +20,16 @@ PPS):
     A 1|2 P P  S | P P S
     B 1|2 P P dP | F P S
 
-Now there is the sequence \"Flip, Pass\" as part of that pattern and you
+Now there is the sequence "Flip, Pass" as part of that pattern and you
 can do the same thing again: you throw the Pass one beat earlier, but
-higher so that it arrives at the same time as before. The \"self\" is
+higher so that it arrives at the same time as before. The "self" is
 thrown yet one beat later and again with one beat shorter flight time
 and so turns into a [zip](zip "wikilink"):
 
     A 1|2 P  P  S |  P  P  S
     B 1|2 P  P dP | dP  Z  S
 
-\"Demoting\" the same pass, which is now a zip (siteswap 1) again would
+"Demoting" the same pass, which is now a zip (siteswap 1) again would
 make it a siteswap 0 - an empty hand. And we now have not a pass lined
 up, but a self, which would turn into a [heff](heff "wikilink").
 

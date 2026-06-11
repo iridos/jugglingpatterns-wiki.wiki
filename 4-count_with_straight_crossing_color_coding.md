@@ -1,9 +1,9 @@
 This pattern is part of the [Selfs and
 Passes](Selfs_and_Passes "wikilink") series.
 
-## Patterns to do before this one {#patterns_to_do_before_this_one}
+## Patterns to do before this one
 
--   most of the Jim\'s type of patterns
+- most of the Jim's type of patterns
 
 ## Pattern
 

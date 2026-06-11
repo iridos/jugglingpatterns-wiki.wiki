@@ -1,10 +1,10 @@
 This is a [Why Not](Why_Not "wikilink") for 3 jugglers (6-handed
-siteswap). Everyone juggles the \"why-not\" sequence and only has passes
+siteswap). Everyone juggles the "why-not" sequence and only has passes
 to the next juggler.
 
--   [Link to passist.org with diagrams and
-    animation](https://passist.org/siteswap/c8839?jugglers=3) (sorry, no
-    inline animation for 6 handed siteswap yet)
+- [Link to passist.org with diagrams and
+  animation](https://passist.org/siteswap/c8839?jugglers=3) (sorry, no
+  inline animation for 6 handed siteswap yet)
 
 Sequence with siteswap-numbers
 

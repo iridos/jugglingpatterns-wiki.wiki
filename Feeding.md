@@ -1,5 +1,5 @@
-[thumb\|upright=1.3\|Ready for some
-feeding?](File:Feeding.webp "wikilink")
+![Feeding.webp for some
+feeding?](https://raw.githubusercontent.com/iridos/jugglingpatterns-wiki/main/images/Feeding.webp)
 
 **Feeding** means that one juggler is exchanging passes to two other
 jugglers, while the other two jugglers do not have throws with each

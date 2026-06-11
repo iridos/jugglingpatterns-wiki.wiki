@@ -6,16 +6,13 @@ It is highly recommended to do do either the middle one of the three
 zips behind your back or do the first and last zip behind your back and
 the middle one in front of you. Else timing will probably be horrible.
 
-## Patterns to do before this one {#patterns_to_do_before_this_one}
+## Patterns to do before this one
 
--   [inverted parsnip](inverted_parsnip "wikilink") with zips behind
-    your back
+- [inverted parsnip](inverted_parsnip "wikilink") with zips behind your
+  back
 
-## Brother of Inverted Parsnip {#brother_of_inverted_parsnip}
+## Brother of Inverted Parsnip
 
-```{=mediawiki}
-{{Template:AnimateSiteswap|72722}}
-```
 Sequence:
 
     A 1|2: P P z z z

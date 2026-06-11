@@ -1,4 +1,4 @@
-## Pattern Description {#pattern_description}
+## Pattern Description
 
 This is basically the same pattern as [7-club 2-count
 (doubles)](7-club_2-count_(doubles) "wikilink"), only that the right
@@ -10,8 +10,8 @@ passer has to throw all passes from their left hand.
 
 Because all throws are diagonal, all clubs have to pass through the
 middle. But as only one juggler throws a pass at any beat, they pass
-through there alternating. So it\'s the club from A, B, A, B... that is
-in the middle and hence there are no collisions. Ideally, this passing
+through there alternating. So it's the club from A, B, A, B… that is in
+the middle and hence there are no collisions. Ideally, this passing
 through the pattern should happen in regular time intervals. You can
 quite well see if this is true and this is a very good pattern to learn
 how both must throw to get a regular pattern.
@@ -32,11 +32,11 @@ As text:
     A2|2 DPass Self
     B1|2 Self  DPass
 
-## Next Patterns to Try {#next_patterns_to_try}
+## Next Patterns to Try
 
-If this pattern works even somewhat well, you can try the Jim\'s 2-count
+If this pattern works even somewhat well, you can try the Jim's 2-count
 in which both jugglers keep switching between having double passes from
 their right and from their left hand in a 2-count like fashion:
 
--   [7-club Jim\'s 2-count
-    9669964](7-club_Jim's_2-count_9669964 "wikilink")
+- [7-club Jim's 2-count
+  9669964](7-club_Jim's_2-count_9669964 "wikilink")

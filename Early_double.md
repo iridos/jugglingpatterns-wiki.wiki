@@ -13,23 +13,21 @@ Note that this concept always works - for
 
 ### Examples
 
--   4-count
+- 4-count
 
-instead of
+instead of  
+    pass,     self,     self,     self,      pass,     self,     self,     self
 
-:   pass,     self,     self,     self,      pass,     self,     self,     self
-
-you go
-
-:    pass,     self,     self,     doublepass,hold,     self,     self,     self
+you go  
+     pass,     self,     self,     doublepass,hold,     self,     self,     self
 
 Or written as one letter per throw: instead of `PSSSPSSS` you do
 `PSSDWSSS`
 
--   3-count: `PSSPSS` becomes `PSDWSS`
--   2-count: `PSPS` becomes `PDWS`
+- 3-count: `PSSPSS` becomes `PSDWSS`
+- 2-count: `PSPS` becomes `PDWS`
 
-## Written as Siteswaps {#written_as_siteswaps}
+## Written as Siteswaps
 
 4-count is a half-synchronous [siteswap](siteswap "wikilink"), that can
 be written like this:

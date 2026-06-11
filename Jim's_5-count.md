@@ -1,13 +1,10 @@
-## Patterns to do before this one {#patterns_to_do_before_this_one}
+## Patterns to do before this one
 
--   [5-count](5-count "wikilink")
+- [5-count](5-count "wikilink")
 
-## Jim\'s 5-count {#jims_5_count}
+## Jim's 5-count
 
-```{=mediawiki}
-{{Template:AnimateSiteswap|77466666666}}
-```
-Explanation based on regular n-count: see [Jim\'s
+Explanation based on regular n-count: see [Jim's
 4-count](Jim's_4-count "wikilink"). (The explanation is the same, just
 with a different amount of selfs)
 

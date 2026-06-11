@@ -1,20 +1,18 @@
 ← Back to [Selfless Passing](Selfless_Passing "wikilink") ←
-[thumb\|upright=1\|Pass Zip Zip Pass Zip: Inverted
-Parsnip!](File:Inverted_parsnip.svg "wikilink") This pattern is part of
-the [Selfless Passing](Selfless_Passing "wikilink") series of patterns.
-The series is increasing in difficulty, each higher difficulty level has
-one club more and one zip less.
+![Inverted_parsnip.svg Zip Zip Pass Zip: Inverted
+Parsnip!](https://raw.githubusercontent.com/iridos/jugglingpatterns-wiki/main/images/Inverted_parsnip.svg)
+This pattern is part of the [Selfless
+Passing](Selfless_Passing "wikilink") series of patterns. The series is
+increasing in difficulty, each higher difficulty level has one club more
+and one zip less.
 
-## Patterns to do before this one {#patterns_to_do_before_this_one}
+## Patterns to do before this one
 
--   [5 club 1-count - 744](5_club_1-count_-_744 "wikilink") - should be
-    about similar difficulty as this pattern, but has a simpler sequence
+- [5 club 1-count - 744](5_club_1-count_-_744 "wikilink") - should be
+  about similar difficulty as this pattern, but has a simpler sequence
 
-## Inverted Parsnip {#inverted_parsnip}
+## Inverted Parsnip
 
-```{=mediawiki}
-{{Template:AnimateSiteswap|77222}}
-```
 Sequence:
 
     A 1|1: P Z Z P Z
@@ -53,36 +51,34 @@ pattern tremendously.
 Because this pattern only has 4 clubs and there are also 4 hands, it is
 possible to stop at some points in the pattern. This can be useful in
 the beginning, when you are still busy learning the sequence. But take
-care not to keep making these \"thinking pauses\" for too long. Having a
+care not to keep making these "thinking pauses" for too long. Having a
 steady rhythm in the pattern is important for success.
 
-## Additional Things To Do {#additional_things_to_do}
+## Additional Things To Do
 
 If this becomes easy, you can try doing the single zip behind your back
 and also do the first zip in zip-zip behind your back and the second one
 in front so that the club circles around your body.
 
-## Sibling Patterns {#sibling_patterns}
+## Sibling Patterns
 
--   [Brother of inverted
-    parsnip](Brother_of_inverted_parsnip "wikilink")
+- [Brother of inverted parsnip](Brother_of_inverted_parsnip "wikilink")
 
-## Next Patterns {#next_patterns}
+## Next Patterns
 
-If you haven\'t done it before:
+If you haven't done it before:
 
--   [5-club 1-count](5-club_1-count "wikilink") - should be about
-    similar difficulty as this
+- [5-club 1-count](5-club_1-count "wikilink") - should be about similar
+  difficulty as this
 
-```{=html}
 <!-- -->
-```
--   [parsnip](parsnip "wikilink")
--   [6-club 1-count - 3p](6-club_1-count_-_3p "wikilink")
 
-## Compatible Patterns {#compatible_patterns}
+- [parsnip](parsnip "wikilink")
+- [6-club 1-count - 3p](6-club_1-count_-_3p "wikilink")
 
--   The [Why-Not Family](Why-Not_Family "wikilink") The Why-not series
-    of patterns has a very wide range of difficulties of patterns. This
-    is one of the simplest patterns compatible with it.
--   [Inverted Zapnips](Inverted_Zapnips "wikilink")
+## Compatible Patterns
+
+- The [Why-Not Family](Why-Not_Family "wikilink") The Why-not series of
+  patterns has a very wide range of difficulties of patterns. This is
+  one of the simplest patterns compatible with it.
+- [Inverted Zapnips](Inverted_Zapnips "wikilink")

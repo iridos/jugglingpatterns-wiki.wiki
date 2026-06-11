@@ -1,10 +1,10 @@
 This pattern is part of the [Selfs and
 Passes](Selfs_and_Passes "wikilink") series.
 
-## Patterns to do before this one {#patterns_to_do_before_this_one}
+## Patterns to do before this one
 
--   stable 3 club cascade
--   [5-club 1-count](5-club_1-count "wikilink")
+- stable 3 club cascade
+- [5-club 1-count](5-club_1-count "wikilink")
 
 ## 5-count
 
@@ -29,6 +29,6 @@ P=single [pass](pass "wikilink")
 
 S=[self](self "wikilink")
 
-## Next Patterns {#next_patterns}
+## Next Patterns
 
--   [Jim\'s Bookends PPSPS](Jim's_Bookends_PPSPS "wikilink")
+- [Jim's Bookends PPSPS](Jim's_Bookends_PPSPS "wikilink")

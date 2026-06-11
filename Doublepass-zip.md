@@ -7,7 +7,7 @@ does this -club pattern.
 
 This has two major differences to the 7 club 2-count:
 
-a\) It\'s two clubs less and a much easier to control zip instead of a
+a\) It's two clubs less and a much easier to control zip instead of a
 self. Also the incoming self often is too short and in the way of the
 double pass you want to throw and additionally
 
@@ -16,7 +16,7 @@ side of your knee much more consciously than you would after a regular
 catch of a self, which is already half-way to the correct start of a
 throw.
 
-## Pattern Description {#pattern_description}
+## Pattern Description
 
 A starts with 3 clubs and throws a double pass, while B starts two clubs
 in the left hand and begins with a zip to the right had at the same time
@@ -32,6 +32,6 @@ As text:
     A2|1   DPass   Zip
     B0|2   Zip     DPass
 
-### Patterns to do Next {#patterns_to_do_next}
+### Patterns to do Next
 
 [7-club 2-count (doubles)](7-club_2-count_(doubles) "wikilink")

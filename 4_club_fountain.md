@@ -1,11 +1,11 @@
 This is the 4 object base pattern. Because this is an even number of
-objects, the pattern is not a cascade, but a \"fountain\".
+objects, the pattern is not a cascade, but a "fountain".
 
-## Patterns to Do before {#patterns_to_do_before}
+## Patterns to Do before
 
--   Two clubs in one hand - try to also get a decent amount of catches
-    on your left hand
--   [441](441 "wikilink") - should get at least 100 catches of 441
+- Two clubs in one hand - try to also get a decent amount of catches on
+  your left hand
+- [441](441 "wikilink") - should get at least 100 catches of 441
 
 ## Pattern
 
@@ -18,7 +18,7 @@ or triples or whatever spin). As a preparation for
 [heffs](heff "wikilink") in passing patterns, this also has to be
 practiced with doubles.
 
-## Training Advice {#training_advice}
+## Training Advice
 
 I was told to start the pattern from my weak hand (in my case the left
 hand). Not sure that is really that useful.

@@ -1,6 +1,6 @@
 ← Back to [Double Passes](Double_Passes#7_club_patterns "wikilink") ←
 
-## Pattern Description {#pattern_description}
+## Pattern Description
 
 Pretty much the same as [7-club 2-count
 (doubles)](7-club_2-count_(doubles) "wikilink").
@@ -29,7 +29,7 @@ So when you watch the clubs above you, ideally timing should be in a way
 that a club passes the middle at regular intervals. This is a good
 pattern to practice getting better timing on your throws.
 
-## Next Patterns to Try {#next_patterns_to_try}
+## Next Patterns to Try
 
--   [7-club Jim\'s 2-count
-    9669964](7-club_Jim's_2-count_9669964 "wikilink")
+- [7-club Jim's 2-count
+  9669964](7-club_Jim's_2-count_9669964 "wikilink")

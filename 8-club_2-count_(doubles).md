@@ -1,8 +1,8 @@
-## Patterns to do Before This One {#patterns_to_do_before_this_one}
+## Patterns to do Before This One
 
 [7-club 2-count (doubles)](7-club_2-count_(doubles) "wikilink")
 
-## Pattern description {#pattern_description}
+## Pattern description
 
 Really all very similar to [7-club 2-count
 (doubles)](7-club_2-count_(doubles) "wikilink"), just faster.

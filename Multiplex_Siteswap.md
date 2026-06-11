@@ -10,16 +10,15 @@ objects have to land on the site thrown later as a multiplex.
 
 Because squeeze-catches (catching two different throws at the same time)
 are hard to do, for practical purposes most often one of the throws is a
-siteswap for which the throw can be skipped (i.e. a \"2\" for two
-hands).
+siteswap for which the throw can be skipped (i.e. a "2" for two hands).
 
 Like for example
 
--   `[45]21` [→ see animated gif on
-    jugglinglab.org](https://jugglinglab.org/anim?%5B45%5D21)
+- `[45]21` [→ see animated gif on
+  jugglinglab.org](https://jugglinglab.org/anim?%5B45%5D21)
 
-Here 2 and 1 both end on the same beat and in the same hand. The \"2\"
-is just held after the throw, the second ball is zipped into that hand.
+Here 2 and 1 both end on the same beat and in the same hand. The "2" is
+just held after the throw, the second ball is zipped into that hand.
 
 For swapping sites with the multiplex site, you swap sites with \*one\*
 of the two numbers in brackets. So for example from `[45]21` you could
@@ -29,5 +28,5 @@ jugglinglab.org](https://jugglinglab.org/anim?%5B35%5D31)).
 Again, for practical real-world juggling purposes, you can only end up
 on multiplexes inside the bracket that you have actually learned how to
 throw. And by now collecting the two balls needed for the multiplex
-throw by simultaneously catching a \"3\" (self) and a \"1\"
+throw by simultaneously catching a "3" (self) and a "1"
 ([zip](zip "wikilink")), we made collecting quite a bit harder.

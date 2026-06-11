@@ -1,7 +1,7 @@
 Back to overview page: [Double
 Passes](Double_Passes#7_club_patterns "wikilink")
 
-## Pattern Description {#pattern_description}
+## Pattern Description
 
 This is a two count with [double passes](double_passes "wikilink"), i.e.
 usually both passers are throwing double passes with their right hand
@@ -27,12 +27,11 @@ Assymetric with one juggler who can at least juggle 6 count popcorn:
     A2|2 4p 3  3   3   4p
     B2|1 3  4  4   4p  3
 
-## Next Patterns to Try {#next_patterns_to_try}
+## Next Patterns to Try
 
--   same pattern, but both throw passes from the left hand
+- same pattern, but both throw passes from the left hand
 
-```{=html}
 <!-- -->
-```
--   [7-club 2-count diagonal
-    (doubles)](7-club_2-count_diagonal_(doubles) "wikilink")
+
+- [7-club 2-count diagonal
+  (doubles)](7-club_2-count_diagonal_(doubles) "wikilink")

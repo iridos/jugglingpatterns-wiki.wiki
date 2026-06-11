@@ -1,10 +1,10 @@
 This pattern is part of the [Selfs and
 Passes](Selfs_and_Passes "wikilink") series.
 
-## Patterns to do before this one {#patterns_to_do_before_this_one}
+## Patterns to do before this one
 
--   stable 3 club cascade
--   [5-club 1-count](5-club_1-count "wikilink")
+- stable 3 club cascade
+- [5-club 1-count](5-club_1-count "wikilink")
 
 ## 3-count
 
@@ -30,10 +30,9 @@ S=[self](self "wikilink")
     A 1|2:  P S S
     B 1|2:  P S S
 
-## Next Patterns {#next_patterns}
+## Next Patterns
 
--   Any other patterns of the [Selfs and
-    Passes](Selfs_and_Passes "wikilink") series.
--   [Simple 3-count Runaround](Simple_3-count_Runaround "wikilink") (3
-    jugglers, can be extended to more, but has increasingly less
-    juggling)
+- Any other patterns of the [Selfs and
+  Passes](Selfs_and_Passes "wikilink") series.
+- [Simple 3-count Runaround](Simple_3-count_Runaround "wikilink") (3
+  jugglers, can be extended to more, but has increasingly less juggling)

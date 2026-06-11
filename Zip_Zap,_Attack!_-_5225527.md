@@ -1,27 +1,23 @@
 This pattern is directly related to zap-zap-zip in its siteswap and
 introduces a pass into patterns with zaps and zips.
 
-## Pre-requisite Patterns {#pre_requisite_patterns}
+## Pre-requisite Patterns
 
--   [Zap zap zip](Zap_zap_zip "wikilink")
--   [Inverted Parsnip](Inverted_Parsnip "wikilink")
+- [Zap zap zip](Zap_zap_zip "wikilink")
+- [Inverted Parsnip](Inverted_Parsnip "wikilink")
 
-## Compatible Compagnion Pattern {#compatible_compagnion_pattern}
+## Compatible Compagnion Pattern
 
 This pattern has no pass, but instead features a
 [flip](flip "wikilink") - and it is compatible to this one. So one
 juggler can do one pattern, the other can do the other - you can even
 switch back and forth between the two while juggling.
 
--   [Zap and Zip Until You Flip](Zap_and_Zip_Until_You_Flip "wikilink")
-    → Combined patterns:
-    -   ```{=mediawiki}
-        {{Template:LinkToSiteswap|55255275225524}}
-        ```
+- [Zap and Zip Until You Flip](Zap_and_Zip_Until_You_Flip "wikilink") →
+  Combined patterns:
+  - 
 
-    -   ```{=mediawiki}
-        {{Template:LinkToSiteswap|55275225524552}}
-        ```
+  - 
 
 == Pattern Description
 
@@ -35,9 +31,6 @@ height of the zaps and the pass differ from each other, i.e. the pass
 should clearly be higher than the zap so that they arrive at the other
 jugglers hand in the regular beat.
 
-```{=mediawiki}
-{{Template:AnimateSiteswap|5225527}}
-```
 Sequence: zap, zip, zap, zip, zap, pass! zip
 
 A starts with one club in the left hand and one club in the right hand

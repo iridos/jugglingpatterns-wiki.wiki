@@ -14,9 +14,9 @@ with a club less than Funky Bookens.
 
 First patterns with a heff - 5 club why nots
 
--   [5 Club Why-Not 86227](5_Club_Why-Not_86227 "wikilink")
-    -   86272
--   [5 Club Not-Why 86722](5_Club_Not-Why_86722 "wikilink")
+- [5 Club Why-Not 86227](5_Club_Why-Not_86227 "wikilink")
+  - 86272
+- [5 Club Not-Why 86722](5_Club_Not-Why_86722 "wikilink")
 
 There are 7 and 8 club why-not, which feature two double and two triple
 passes, respectively. If one wants to be consistent with this, the two
@@ -25,119 +25,109 @@ why-not and are good training patterns for why-not) should not really be
 called 5-club why not. But the names have been widely established and so
 I present:
 
--   [The Real 5-club Why-not](The_Real_5-club_Why-not "wikilink")
--   [The Real 5-club Not-why](The_Real_5-club_Not-why "wikilink")
+- [The Real 5-club Why-not](The_Real_5-club_Why-not "wikilink")
+- [The Real 5-club Not-why](The_Real_5-club_Not-why "wikilink")
 
-## 6 clubs {#clubs_1}
+## 6 clubs
 
-### Classic Compatible Why Not Patterns {#classic_compatible_why_not_patterns}
+### Classic Compatible Why Not Patterns
 
 If you are throwing why-not with someone, you can freely switch between
 these pattenrs
 
--   [Why Not](Why_Not "wikilink") 86277
--   [Not Why](Not_Why "wikilink") 86772
--   [Not Likely](Not_Likely "wikilink") 96672
+- [Why Not](Why_Not "wikilink") 86277
+- [Not Why](Not_Why "wikilink") 86772
+- [Not Likely](Not_Likely "wikilink") 96672
 
-### Other Compatible Patterns {#other_compatible_patterns}
+### Other Compatible Patterns
 
-#### With Flips {#with_flips}
+#### With Flips
 
--   [Jim\'s 2-count](Jim's_2-count "wikilink") 77466
+- [Jim's 2-count](Jim's_2-count "wikilink") 77466
 
-#### With Zaps {#with_zaps}
+#### With Zaps
 
--   75666 (pass, self, self, zap, self)
+- 75666 (pass, self, self, zap, self)
 
-#### With Zaps and Heffs {#with_zaps_and_heffs}
+#### With Zaps and Heffs
 
--   75864 (pass, heff, flip, zap, self)
+- 75864 (pass, heff, flip, zap, self)
 
-```{=html}
 <!-- -->
-```
--   55668 (zap, self, zap, self, heff)
 
-```{=html}
+- 55668 (zap, self, zap, self, heff)
+
 <!-- -->
-```
--   84567 (heff, zap, pass, flip, self)
 
-```{=html}
+- 84567 (heff, zap, pass, flip, self)
+
 <!-- -->
-```
--   78852 (pass, heff, zip, heff, zap)
 
-```{=html}
+- 78852 (pass, heff, zip, heff, zap)
+
 <!-- -->
-```
--   75864 (pass, heff, flip, zap, self)
 
-```{=html}
+- 75864 (pass, heff, flip, zap, self)
+
 <!-- -->
-```
--   56784 (zap, pass, flip, self, heff)
 
-#### With Double Passes (No Heffs, No Zaps) {#with_double_passes_no_heffs_no_zaps}
+- 56784 (zap, pass, flip, self, heff)
 
--   97446 (double pass, flip, self, pass, flip)
+#### With Double Passes (No Heffs, No Zaps)
 
-```{=html}
+- 97446 (double pass, flip, self, pass, flip)
+
 <!-- -->
-```
--   99642 (double pass, self, zip, double pass, flip)
 
-```{=html}
+- 99642 (double pass, self, zip, double pass, flip)
+
 <!-- -->
-```
--   92478 (double pass, flip, heff, zip, pass)
 
-#### With Double Passes and Heffs (No Zaps) {#with_double_passes_and_heffs_no_zaps}
+- 92478 (double pass, flip, heff, zip, pass)
 
--   97428 The One to Concentrate (double pass, flip, heff, pass, zip)
+#### With Double Passes and Heffs (No Zaps)
 
-```{=html}
+- 97428 The One to Concentrate (double pass, flip, heff, pass, zip)
+
 <!-- -->
-```
--   97842 The Other One to Concentrate (double pass, heff, zip, pass,
-    flip)
 
-#### With Double Passes and Heffs and Zaps {#with_double_passes_and_heffs_and_zaps}
+- 97842 The Other One to Concentrate (double pass, heff, zip, pass,
+  flip)
 
--   94458 (double pass, flip, heff, flip, zap)
+#### With Double Passes and Heffs and Zaps
 
-```{=html}
+- 94458 (double pass, flip, heff, flip, zap)
+
 <!-- -->
-```
--   96852 (double pass, heff, zip, self, zap)
 
-### Also Why-Not but not Compatible with Why-Not {#also_why_not_but_not_compatible_with_why_not}
+- 96852 (double pass, heff, zip, self, zap)
 
--   [Maybe - 78672](Maybe_-_78672 "wikilink")
--   [Maybe Not - 79662](Maybe_Not_-_79662 "wikilink")
+### Also Why-Not but not Compatible with Why-Not
 
-## 7 clubs {#clubs_2}
+- [Maybe - 78672](Maybe_-_78672 "wikilink")
+- [Maybe Not - 79662](Maybe_Not_-_79662 "wikilink")
 
--   [7 club why-not 9968926](7_club_why-not_9968926 "wikilink")
--   [7 club not-why 9689962](7_club_not-why_9689962 "wikilink")
+## 7 clubs
 
-```{=html}
+- [7 club why-not 9968926](7_club_why-not_9968926 "wikilink")
+- [7 club not-why 9689962](7_club_not-why_9689962 "wikilink")
+
 <!-- -->
-```
--   7 club Jim\'s 2 count 9669964
--   7 club Jim\'s 2 count (variation) 9964786
--   7 club Jim\'s 2 count (variation) 9784966
+
+- 7 club Jim's 2 count 9669964
+- 7 club Jim's 2 count (variation) 9964786
+- 7 club Jim's 2 count (variation) 9784966
 
 From passist.org:
 
--   9788926 7 club why not (variation)
--   9689962 7 club not why
--   9689782 7 club not why (variation)
--   7889962 7 club not why (variation)
--   7889782 7 club not why (variation)
--   9969268 7 club maybe (1)
--   9968296 7 club maybe (2)
--   9968278 7 club maybe (variation)
--   9669968926 why rei (6 club why-not sequence with double passes)
--   9964786 7 club Jim\'s 2 count (variation)
--   9784966 7 club Jim\'s 2 count (variation)
+- 9788926 7 club why not (variation)
+- 9689962 7 club not why
+- 9689782 7 club not why (variation)
+- 7889962 7 club not why (variation)
+- 7889782 7 club not why (variation)
+- 9969268 7 club maybe (1)
+- 9968296 7 club maybe (2)
+- 9968278 7 club maybe (variation)
+- 9669968926 why rei (6 club why-not sequence with double passes)
+- 9964786 7 club Jim's 2 count (variation)
+- 9784966 7 club Jim's 2 count (variation)

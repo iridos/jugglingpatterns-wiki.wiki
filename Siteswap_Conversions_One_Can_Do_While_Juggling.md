@@ -10,7 +10,7 @@ patterns containing passes like 3p and also containing passes like 7 (or
 
 Most notably, as one of the first tricks many people learned in 4-count:
 
--   early double: self,singlepass → doublepass,flip
+- early double: self,singlepass → doublepass,flip
 
 But there are many more.
 
@@ -19,26 +19,23 @@ Often, the change can completely stay away from changing passes:
 (double sided arrows ↔ used, because all operations are also possible in
 the other direction)
 
--   self, self ↔ heff, flip (33 ↔ 42)
--   flip, self ↔ heff, zip (23 ↔ 41)
--   self,self,self ↔ heff, heff, zip (333 ↔ 441)
--   self,(XXX),self ↔ tripleself, (XXX), zip
-    -   self,self,self ↔ tripleself, self, zip (333 ↔ 531)
-    -   self, pass, self ↔ tripleself, pass, zip (3(P)3 ↔ 5(P)1)
--   heff, heff ↔ tripleself, self (44 ↔ 53)
+- self, self ↔ heff, flip (33 ↔ 42)
+- flip, self ↔ heff, zip (23 ↔ 41)
+- self,self,self ↔ heff, heff, zip (333 ↔ 441)
+- self,(XXX),self ↔ tripleself, (XXX), zip
+  - self,self,self ↔ tripleself, self, zip (333 ↔ 531)
+  - self, pass, self ↔ tripleself, pass, zip (3(P)3 ↔ 5(P)1)
+- heff, heff ↔ tripleself, self (44 ↔ 53)
 
 Changing passes:
 
--   pass, zip ↔ flip, zap
--   pass, flip ↔ self, zap
--   pass, self ↔ heff, zap
--   pass, heff ↔ triple-self, zap
+- pass, zip ↔ flip, zap
+- pass, flip ↔ self, zap
+- pass, self ↔ heff, zap
+- pass, heff ↔ triple-self, zap
 
-```{=html}
 <!-- -->
-```
--   self, pass ↔ doublepass,flip
--   self, pass, pass ↔ doublepass, doublepass, zip (3, 3p, 3p ↔ 4p, 4p,
-    1)
--   self, pass, pass ↔ triplepass, singlepass, zip (3, 3p, 3p ↔ 5p, 3p,
-    1)
+
+- self, pass ↔ doublepass,flip
+- self, pass, pass ↔ doublepass, doublepass, zip (3, 3p, 3p ↔ 4p, 4p, 1)
+- self, pass, pass ↔ triplepass, singlepass, zip (3, 3p, 3p ↔ 5p, 3p, 1)

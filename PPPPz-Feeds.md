@@ -2,25 +2,25 @@
 period 5 patterns with two passes, essentially all patterns that are
 compatible with [Why Not](Why_Not "wikilink"):
 
-`<b>`{=html}4 clubs`</b>`{=html}
+<b>4 clubs</b>
 
--   [Inverted Parsnip](Inverted_Parsnip "wikilink")
--   based on this, the [Inverted Zapnips](Inverted_Zapnips "wikilink")
+- [Inverted Parsnip](Inverted_Parsnip "wikilink")
+- based on this, the [Inverted Zapnips](Inverted_Zapnips "wikilink")
 
-`<b>`{=html}6 clubs`</b>`{=html}
+<b>6 clubs</b>
 
--   [Why Not](Why_Not "wikilink")
--   [Jim\'s 2-count](Jim's_2-count "wikilink") (preferrably with flips
-    for good timing)
--   [Not Why](Not_Why "wikilink")
--   [Not Likely](Not_Likely "wikilink")
+- [Why Not](Why_Not "wikilink")
+- [Jim's 2-count](Jim's_2-count "wikilink") (preferrably with flips for
+  good timing)
+- [Not Why](Not_Why "wikilink")
+- [Not Likely](Not_Likely "wikilink")
 
-`<b>`{=html}8 clubs`</b>`{=html}
+<b>8 clubs</b>
 
--   97978
--   99697
--   99994
--   a7797
+- 97978
+- 99697
+- 99994
+- a7797
 
 For all of these, the feeder can either do the role with straight or
 with crossing passes. The patterns in which the feeder does straight
@@ -31,7 +31,7 @@ left hand)
 Also, each fedee can do any of the above patterns - independent of the
 numbers of clubs in the pattern.
 
-## PPPPz Base Pattern {#ppppz_base_pattern}
+## PPPPz Base Pattern
 
     A 1|2: P P z P P
     B 1|2:  P P P P z
@@ -42,7 +42,7 @@ To find the start into the sequence, you take the role of the juggler
 who we are turning into two feedee roles and match up passes there with
 the two fedees.
 
-## Inverted Parsnip {#inverted_parsnip}
+## Inverted Parsnip
 
 Inverted Parsnip base pattern:
 
@@ -51,12 +51,11 @@ Inverted Parsnip base pattern:
 
 P = Pass z = zip
 
--   B0: juggler B of PPPPz
--   B1, B2: juggler B of PzzPz
+- B0: juggler B of PPPPz
+- B1, B2: juggler B of PzzPz
 
-```{=html}
 <!-- -->
-```
+
     B0 1|2:  P P P P z
     B1 1|1:  P z P Z z
     B2 1|1:  z P z P z
@@ -71,7 +70,7 @@ Resulting feed:
     B 1|1:  P z P z z
     C 1|1:  z P z P z
 
-## Why Not {#why_not}
+## Why Not
 
 For Why Not, we can now just switch PzPzz vs PSPHz
 
@@ -81,7 +80,7 @@ For Why Not, we can now just switch PzPzz vs PSPHz
 
 H = Heff
 
-## Not Why {#not_why}
+## Not Why
 
 For Why Not, we can now just switch PzPzz vs PHPSz
 
@@ -89,7 +88,7 @@ For Why Not, we can now just switch PzPzz vs PHPSz
     B 1|1:  P H P S z
     C 1|1:  z P H P S
 
-## Jim\'s 2-count {#jims_2_count}
+## Jim's 2-count
 
     A 1|2: P P z P P
     B 1|1:  P S P F S
@@ -97,13 +96,13 @@ For Why Not, we can now just switch PzPzz vs PHPSz
 
 F = [Flip](Flip "wikilink")
 
-## Inverted Zapnips {#inverted_zapnips}
+## Inverted Zapnips
 
-Just one zapnip shown here for reference... if you followed the advice
-to learn how to switch from inverted parsnip to any of the inverted
-zapnips while juggling the pattern, you can also switch between all of
-those during the feed (or just switch into the zapnip after some
-starting regular inverted zapnip to create a nice start)
+Just one zapnip shown here for reference… if you followed the advice to
+learn how to switch from inverted parsnip to any of the inverted zapnips
+while juggling the pattern, you can also switch between all of those
+during the feed (or just switch into the zapnip after some starting
+regular inverted zapnip to create a nice start)
 
 ### PzFZz
 

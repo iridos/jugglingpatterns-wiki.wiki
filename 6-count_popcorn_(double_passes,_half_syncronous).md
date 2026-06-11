@@ -4,7 +4,7 @@ This popcorn is often used as the first popcorn for people to learn,
 because the passes thrown as doubles mix better with the
 [heffs](heff "wikilink"), that are also doubles.
 
-## Pattern Description {#pattern_description}
+## Pattern Description
 
 A 2\|2 and B 1\|2: see [Pattern Start
 Notation](Pattern_Start_Notation "wikilink") ;
@@ -21,13 +21,13 @@ in words: (explanation: dpass=double pass, [heff](heff "wikilink"),
     A 2|2 dpass, self, self, self,  heff, heff
     B 1|2 self,  heff, heff, dpass, self, self 
 
-As with all Popcorns, \"heff, heff\" can also be thrown as triple self
-(\"tself\") and single self (\"self\") (juggler A):
+As with all Popcorns, "heff, heff" can also be thrown as triple self
+("tself") and single self ("self") (juggler A):
 
     A 2|2 dpass, self, self, self,  tself, self
     B 1|2 self,  heff, heff, dpass, self, self 
 
-## Compatible Patterns {#compatible_patterns}
+## Compatible Patterns
 
--   one side can just react with \"self, double pass\" on the incoming
-    double pass
+- one side can just react with "self, double pass" on the incoming
+  double pass
